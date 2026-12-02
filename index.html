@@ -420,6 +420,70 @@
             display: block;
         }
 
+        /* Portada limpia con botón de reproducción (evita que YouTube tape el texto en móvil) */
+        .vsl-facade {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            padding: 0;
+            background: #090908;
+            cursor: pointer;
+            display: block;
+            overflow: hidden;
+        }
+
+        .vsl-facade img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.3s ease;
+        }
+
+        .vsl-facade:hover img {
+            transform: scale(1.025);
+            filter: brightness(1.05);
+        }
+
+        .vsl-play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 4.1rem;
+            height: 4.1rem;
+            border-radius: 50%;
+            background: rgba(15, 14, 12, 0.82);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border: 2px solid var(--gold-light);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.75), 0 0 24px rgba(212, 175, 55, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.28s ease, box-shadow 0.28s ease;
+        }
+
+        .vsl-play-btn svg {
+            width: 1.55rem;
+            height: 1.55rem;
+            fill: var(--gold-light);
+            margin-left: 0.2rem;
+            transition: fill 0.28s ease;
+        }
+
+        .vsl-facade:hover .vsl-play-btn {
+            transform: translate(-50%, -50%) scale(1.08);
+            background: var(--gold);
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.85), 0 0 32px rgba(212, 175, 55, 0.55);
+        }
+
+        .vsl-facade:hover .vsl-play-btn svg {
+            fill: #141311;
+        }
+
         @media (min-width: 768px) {
             .vsl-frame-wrap {
                 padding: 0.45rem;
@@ -427,6 +491,14 @@
             }
             .vsl-frame {
                 border-radius: 0.85rem;
+            }
+            .vsl-play-btn {
+                width: 4.85rem;
+                height: 4.85rem;
+            }
+            .vsl-play-btn svg {
+                width: 1.85rem;
+                height: 1.85rem;
             }
         }
 
@@ -1605,14 +1677,25 @@
 
             <!-- Reproductor de YouTube integrado en formato cine 16:9 -->
             <div class="vsl-frame-wrap">
-                <div class="vsl-frame">
-                    <iframe
-                        src="https://www.youtube.com/embed/wSBzDiYbSHc?rel=0&modestbranding=1"
-                        title="Método Fénix — Darío Arrigazzi"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allowfullscreen>
-                    </iframe>
+                <div class="vsl-frame" id="vsl-player">
+                    <button
+                        type="button"
+                        class="vsl-facade"
+                        id="vsl-facade"
+                        data-video-id="wSBzDiYbSHc"
+                        aria-label="Reproducir vídeo: Desactiva tus bloqueos de raíz"
+                    >
+                        <img
+                            src="https://i.ytimg.com/vi/wSBzDiYbSHc/maxresdefault.jpg"
+                            onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/wSBzDiYbSHc/hqdefault.jpg';"
+                            alt="Portada del vídeo de Darío Arrigazzi"
+                            fetchpriority="high"
+                            decoding="sync"
+                        >
+                        <span class="vsl-play-btn" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg>
+                        </span>
+                    </button>
                 </div>
             </div>
 
@@ -1991,6 +2074,25 @@
      ========================================================= -->
 <script>
 (function() {
+    /* 0. Reproductor VSL con portada limpia (carga YouTube al pulsar) */
+    try {
+        var vslFacade = document.getElementById('vsl-facade');
+        var vslPlayer = document.getElementById('vsl-player');
+        if (vslFacade && vslPlayer) {
+            vslFacade.addEventListener('click', function() {
+                var videoId = vslFacade.getAttribute('data-video-id');
+                var iframe = document.createElement('iframe');
+                iframe.src = 'https://www.youtube.com/embed/' + videoId + '?autoplay=1&rel=0&playsinline=1';
+                iframe.title = 'Método Fénix — Darío Arrigazzi';
+                iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+                iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+                iframe.allowFullscreen = true;
+                vslPlayer.innerHTML = '';
+                vslPlayer.appendChild(iframe);
+            });
+        }
+    } catch (e) {}
+
     /* 1. Selector de programas (Personal vs Emprendedores) con soporte para URL ?modo= */
     try {
         var body = document.body;
