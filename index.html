@@ -26,6 +26,7 @@
     <meta charset="UTF-8">
     <script>document.documentElement.classList.add('js');</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f0e0c">
     <title>Método Fénix | Darío Arrigazzi — Transformación Personal y Mentoría de Negocios</title>
     <meta name="description" content="Descubre en 3 minutos el Método Fénix de Darío Arrigazzi: desactiva los bloqueos inconscientes que condicionan tus resultados en tu vida y en tu negocio.">
     <meta name="robots" content="index, follow">
@@ -89,6 +90,7 @@
         html {
             scroll-behavior: smooth;
             overflow-x: hidden;
+            overflow-x: clip;
             background-color: var(--bg-2);
         }
 
@@ -101,6 +103,7 @@
             color: var(--cream);
             line-height: 1.65;
             overflow-x: hidden;
+            overflow-x: clip;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
         }
@@ -114,6 +117,10 @@
         a {
             color: inherit;
             text-decoration: none;
+        }
+
+        a, button {
+            touch-action: manipulation;
         }
 
         ul {
@@ -510,7 +517,7 @@
             justify-content: center;
             gap: 0.85rem;
             max-width: 26rem;
-            margin: 2.15rem auto 0;
+            margin: 1.35rem auto 0;
         }
 
         .vsl-actions .btn {
@@ -562,9 +569,11 @@
             font-weight: 600;
             letter-spacing: 0.08em;
             text-transform: uppercase;
+            line-height: 1.35;
+            text-align: center;
             color: #141311;
             background: linear-gradient(135deg, var(--gold-light), var(--gold));
-            padding: 0.26rem 0.8rem;
+            padding: 0.28rem 0.85rem;
             border-radius: 999px;
             margin-bottom: 0.65rem;
         }
@@ -581,11 +590,11 @@
         }
 
         .promo-banner p {
-            font-size: 0.84rem;
+            font-size: 0.88rem;
             color: var(--muted);
             max-width: 40rem;
             margin: 0 auto;
-            line-height: 1.52;
+            line-height: 1.54;
         }
 
         .promo-banner strong {
@@ -630,8 +639,9 @@
             background: transparent;
             color: var(--muted);
             font-family: var(--sans);
-            font-size: 0.74rem;
+            font-size: 0.75rem;
             font-weight: 600;
+            min-height: 44px;
             padding: 0.65rem 0.55rem;
             border-radius: 999px;
             cursor: pointer;
@@ -808,7 +818,7 @@
 
         .path .path-desc {
             color: var(--muted);
-            font-size: 0.88rem;
+            font-size: 0.9rem;
             margin-bottom: 1.15rem;
         }
 
@@ -818,9 +828,9 @@
 
         .includes li {
             position: relative;
-            padding: 0.32rem 0 0.32rem 1.6rem;
-            font-size: 0.86rem;
-            line-height: 1.48;
+            padding: 0.34rem 0 0.34rem 1.6rem;
+            font-size: 0.89rem;
+            line-height: 1.5;
             color: rgba(245, 239, 224, 0.84);
         }
 
@@ -979,6 +989,7 @@
             display: flex;
             gap: 0.95rem;
             overflow-x: auto;
+            overscroll-behavior-x: contain;
             scroll-snap-type: x mandatory;
             scroll-padding-inline: 1rem;
             padding: 0.5rem 1rem 1.35rem;
@@ -995,6 +1006,7 @@
         }
 
         .video {
+            position: relative;
             flex: 0 0 74vw;
             max-width: 17.5rem;
             aspect-ratio: 9 / 16;
@@ -1012,10 +1024,38 @@
         }
 
         .video iframe {
+            position: absolute;
+            inset: 0;
             width: 100%;
             height: 100%;
             border: 0;
             display: block;
+        }
+
+        .video .vsl-play-btn {
+            width: 3.6rem;
+            height: 3.6rem;
+        }
+
+        .video .vsl-play-btn svg {
+            width: 1.35rem;
+            height: 1.35rem;
+        }
+
+        .video-label {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 1.8rem 0.85rem 0.75rem;
+            background: linear-gradient(transparent, rgba(10, 9, 8, 0.88));
+            font-family: var(--sans);
+            font-size: 0.76rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            color: var(--cream);
+            text-align: left;
+            pointer-events: none;
         }
 
         .v-marta {
@@ -1040,6 +1080,7 @@
             flex: 0 0 76vw;
             max-width: 17rem;
             height: 23rem;
+            max-height: 62vh;
             scroll-snap-align: center;
             background: rgba(255, 255, 255, 0.025);
             border: 1px solid var(--line);
@@ -1094,6 +1135,7 @@
                 width: 100%;
                 max-width: none;
                 height: auto;
+                max-height: none;
                 margin-bottom: 1.25rem;
                 break-inside: avoid;
                 padding: 0.45rem;
@@ -1531,7 +1573,7 @@
         footer {
             background: var(--bg-2);
             border-top: 1px solid var(--line);
-            padding: 2.75rem 0 2.25rem;
+            padding: 2.75rem 0 calc(2.25rem + env(safe-area-inset-bottom));
             text-align: center;
             font-size: 0.86rem;
         }
@@ -1545,9 +1587,15 @@
         }
 
         .contacts a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            max-width: 100%;
+            overflow-wrap: anywhere;
             color: var(--cream);
             font-size: 0.8rem;
-            padding: 0.5rem 0.95rem;
+            padding: 0.6rem 1.05rem;
             background: rgba(243, 236, 217, 0.035);
             border: 1px solid var(--line);
             border-radius: 999px;
@@ -1564,10 +1612,15 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 0.55rem 1.25rem;
-            font-size: 0.76rem;
-            color: rgba(243, 236, 217, 0.5);
+            gap: 0.25rem 1rem;
+            font-size: 0.78rem;
+            color: rgba(243, 236, 217, 0.55);
             margin-bottom: 1.2rem;
+        }
+
+        .legal a {
+            display: inline-block;
+            padding: 0.45rem 0.25rem;
         }
 
         .legal a:hover {
@@ -1625,13 +1678,13 @@
             position: absolute;
             top: 0.6rem;
             right: 0.6rem;
-            width: 2.5rem;
-            height: 2.5rem;
+            width: 2.75rem;
+            height: 2.75rem;
             border-radius: 50%;
             border: 1px solid rgba(255, 255, 255, 0.22);
             background: rgba(15, 14, 12, 0.88);
             color: #fff;
-            font-size: 1.45rem;
+            font-size: 1.5rem;
             line-height: 1;
             cursor: pointer;
             display: flex;
@@ -1683,6 +1736,7 @@
                         class="vsl-facade"
                         id="vsl-facade"
                         data-video-id="wSBzDiYbSHc"
+                        data-video-title="Método Fénix — Darío Arrigazzi"
                         aria-label="Reproducir vídeo: Desactiva tus bloqueos de raíz"
                     >
                         <img
@@ -1724,14 +1778,13 @@
 
             <!-- AVISO DE OFERTA ESPECIAL DE CIERRE DE AÑO (Edita las fechas aquí fácilmente) -->
             <div class="promo-banner reveal" role="note" aria-label="Condiciones especiales de Cierre de Año">
-                <span class="promo-kicker">Edición Cierre de Año · Del 4 al 14 de diciembre</span>
+                <span class="promo-kicker">Edición Cierre de Año · Del 5 al 15 de diciembre</span>
                 <h3><span>35 % de descuento</span> en pago único en procesos individuales</h3>
                 <p>
-                    Para celebrar el cierre de año y el lanzamiento de la nueva web, abro <strong>5 plazas con condiciones irrepetibles</strong> en pago único (también puedes optar por cuotas al precio habitual).
+                    Para celebrar el cierre de año y el lanzamiento de la nueva web, abro <strong>condiciones irrepetibles</strong> en pago único (también puedes optar por cuotas al precio habitual).
                 </p>
                 <div class="promo-meta">
-                    <span>✦ Activa del 4 al 14 de diciembre</span>
-                    <span>✦ Solo 5 plazas disponibles</span>
+                    <span>✦ Activa del 5 al 15 de diciembre</span>
                     <span>✦ Reservando tu llamada en estas fechas aseguras el descuento</span>
                 </div>
             </div>
@@ -1788,7 +1841,7 @@
                             <span class="price-current">97 €</span>
                             <span class="price-save">Ahorras 53 €</span>
                         </div>
-                        <span class="price-sub">Oferta del 4 al 14 dic · <strong>Descontables</strong> si pasas al programa de 3 meses</span>
+                        <span class="price-sub">Oferta del 5 al 15 dic · <strong>Descontables</strong> si pasas al programa de 3 meses</span>
                     </div>
                     <p class="path-desc">Localizamos la raíz inconsciente de tu bloqueo y te llevas herramientas desde el día 1.</p>
                     <ul class="includes">
@@ -1812,7 +1865,7 @@
                             <span class="price-current">624 €</span>
                             <span class="price-save">Ahorras 336 €</span>
                         </div>
-                        <span class="price-sub"><strong>Pago único del 4 al 14 dic</strong> · O 3 cuotas de 320 € / mes (precio habitual)</span>
+                        <span class="price-sub"><strong>Pago único del 5 al 15 dic</strong> · O 3 cuotas de 320 € / mes (precio habitual)</span>
                     </div>
                     <p class="path-desc">Proceso mano a mano conmigo para desactivar la culpa, sanar emociones reprimidas y vivir en paz.</p>
                     <ul class="includes">
@@ -1864,7 +1917,7 @@
                             <span class="price-current">162 €</span>
                             <span class="price-save">Ahorras 88 €</span>
                         </div>
-                        <span class="price-sub">Oferta del 4 al 14 dic · <strong>Descontables</strong> si pasas a la Mentoría 1 a 1</span>
+                        <span class="price-sub">Oferta del 5 al 15 dic · <strong>Descontables</strong> si pasas a la Mentoría 1 a 1</span>
                     </div>
                     <p class="path-desc">Detectamos el bloqueo inconsciente y el cuello de botella estratégico que frenan tu proyecto.</p>
                     <ul class="includes">
@@ -1889,7 +1942,7 @@
                             <span class="price-current">877 €</span>
                             <span class="price-save">Ahorras 473 €</span>
                         </div>
-                        <span class="price-sub"><strong>Pago único del 4 al 14 dic</strong> · O 3 cuotas de 450 € / mes (precio habitual)</span>
+                        <span class="price-sub"><strong>Pago único del 5 al 15 dic</strong> · O 3 cuotas de 450 € / mes (precio habitual)</span>
                     </div>
                     <p class="path-desc">Mentalidad (PNL y UCDM) unida a mi experiencia como exempresario y Director de Operaciones.</p>
                     <ul class="includes">
@@ -1922,12 +1975,30 @@
             </blockquote>
         </div>
 
-        <!-- Testimonios en vídeo -->
+        <!-- Testimonios en vídeo (con portada limpia para permitir deslizar sin trabas en móvil) -->
         <p class="swipe-hint" aria-hidden="true">Desliza para ver más vídeos →</p>
         <div class="snap videos reveal" aria-label="Testimonios en vídeo">
-            <div class="video v-ryan"><iframe src="https://www.youtube.com/embed/iBStROsIr2s?rel=0" title="Testimonio de Ryan" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-            <div class="video v-marta"><iframe src="https://www.youtube.com/embed/nES2IuiHWGk?rel=0" title="Testimonio de Marta" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-            <div class="video v-natalia"><iframe src="https://www.youtube.com/embed/ZD7JmoxYowE?rel=0" title="Testimonio de Natalia" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+            <div class="video v-ryan">
+                <button type="button" class="vsl-facade" data-video-id="iBStROsIr2s" data-video-title="Testimonio de Ryan" aria-label="Reproducir testimonio de Ryan">
+                    <img src="https://i.ytimg.com/vi/iBStROsIr2s/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/iBStROsIr2s/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/iBStROsIr2s/hqdefault.jpg';" alt="Testimonio en vídeo de Ryan" loading="lazy" decoding="async">
+                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
+                    <span class="video-label">Testimonio de Ryan</span>
+                </button>
+            </div>
+            <div class="video v-marta">
+                <button type="button" class="vsl-facade" data-video-id="nES2IuiHWGk" data-video-title="Testimonio de Marta" aria-label="Reproducir testimonio de Marta">
+                    <img src="https://i.ytimg.com/vi/nES2IuiHWGk/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/nES2IuiHWGk/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nES2IuiHWGk/hqdefault.jpg';" alt="Testimonio en vídeo de Marta" loading="lazy" decoding="async">
+                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
+                    <span class="video-label">Testimonio de Marta</span>
+                </button>
+            </div>
+            <div class="video v-natalia">
+                <button type="button" class="vsl-facade" data-video-id="ZD7JmoxYowE" data-video-title="Testimonio de Natalia" aria-label="Reproducir testimonio de Natalia">
+                    <img src="https://i.ytimg.com/vi/ZD7JmoxYowE/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/ZD7JmoxYowE/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ZD7JmoxYowE/hqdefault.jpg';" alt="Testimonio en vídeo de Natalia" loading="lazy" decoding="async">
+                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
+                    <span class="video-label">Testimonio de Natalia</span>
+                </button>
+            </div>
         </div>
 
         <!-- Capturas de reseñas (con zoom al hacer clic) -->
@@ -2074,23 +2145,23 @@
      ========================================================= -->
 <script>
 (function() {
-    /* 0. Reproductor VSL con portada limpia (carga YouTube al pulsar) */
+    /* 0. Reproductores de YouTube con portada limpia (VSL + testimonios; mejora velocidad y deslizamiento móvil) */
     try {
-        var vslFacade = document.getElementById('vsl-facade');
-        var vslPlayer = document.getElementById('vsl-player');
-        if (vslFacade && vslPlayer) {
-            vslFacade.addEventListener('click', function() {
-                var videoId = vslFacade.getAttribute('data-video-id');
+        document.querySelectorAll('.vsl-facade').forEach(function(facade) {
+            facade.addEventListener('click', function() {
+                var videoId = facade.getAttribute('data-video-id');
+                var container = facade.parentElement;
+                if (!videoId || !container) return;
                 var iframe = document.createElement('iframe');
                 iframe.src = 'https://www.youtube.com/embed/' + videoId + '?autoplay=1&rel=0&playsinline=1';
-                iframe.title = 'Método Fénix — Darío Arrigazzi';
+                iframe.title = facade.getAttribute('data-video-title') || 'Método Fénix — Darío Arrigazzi';
                 iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
                 iframe.referrerPolicy = 'strict-origin-when-cross-origin';
                 iframe.allowFullscreen = true;
-                vslPlayer.innerHTML = '';
-                vslPlayer.appendChild(iframe);
+                container.innerHTML = '';
+                container.appendChild(iframe);
             });
-        }
+        });
     } catch (e) {}
 
     /* 1. Selector de programas (Personal vs Emprendedores) con soporte para URL ?modo= */
@@ -2220,7 +2291,7 @@
                     io.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.1, rootMargin: '0px 0px -3% 0px' });
+        }, { threshold: 0.01, rootMargin: '0px 0px -15px 0px' });
 
         document.querySelectorAll('.reveal').forEach(function(el) {
             io.observe(el);
