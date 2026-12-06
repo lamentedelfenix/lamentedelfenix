@@ -427,7 +427,7 @@
             display: block;
         }
 
-        /* Portada limpia con botón de reproducción (evita que YouTube tape el texto en móvil) */
+        /* Portada limpia con botón de reproducción para carrusel de testimonios */
         .vsl-facade {
             position: absolute;
             inset: 0;
@@ -938,6 +938,10 @@
             background: var(--bg);
             padding: 0 0.55rem;
             border-radius: 50%;
+        }
+
+        .alt .quote::before {
+            background: var(--bg-2);
         }
 
         @media (min-width: 768px) {
@@ -1709,7 +1713,7 @@
 
 <main id="top">
     <!-- =========================================================
-         SECCIÓN 1: VÍDEO PROTAGONISTA (LIMPIO Y SIN DISTRACCIONES)
+         SECCIÓN 1: VÍDEO PROTAGONISTA (REPRODUCTOR DIRECTO PARA 1 SOLO TOQUE EN MÓVIL)
          ========================================================= -->
     <section class="vsl-hero" aria-label="Vídeo explicativo del Método Fénix">
         <div class="container">
@@ -1723,28 +1727,16 @@
                 Descubre el origen de tus bloqueos y conflictos y el primer paso para cambiar en <strong>menos de 3 minutos</strong>.
             </p>
 
-            <!-- Reproductor de YouTube integrado en formato cine 16:9 -->
+            <!-- Reproductor directo de YouTube en formato cine 16:9 (1 solo toque en iOS/Instagram + conteo fiable de vistas) -->
             <div class="vsl-frame-wrap">
                 <div class="vsl-frame" id="vsl-player">
-                    <button
-                        type="button"
-                        class="vsl-facade"
-                        id="vsl-facade"
-                        data-video-id="wSBzDiYbSHc"
-                        data-video-title="Método Fénix — Darío Arrigazzi"
-                        aria-label="Reproducir vídeo: Desactiva tus bloqueos de raíz"
-                    >
-                        <img
-                            src="https://i.ytimg.com/vi/wSBzDiYbSHc/maxresdefault.jpg"
-                            onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/wSBzDiYbSHc/hqdefault.jpg';"
-                            alt="Portada del vídeo de Darío Arrigazzi"
-                            fetchpriority="high"
-                            decoding="sync"
-                        >
-                        <span class="vsl-play-btn" aria-hidden="true">
-                            <svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg>
-                        </span>
-                    </button>
+                    <iframe
+                        src="https://www.youtube.com/embed/wSBzDiYbSHc?rel=0&playsinline=1"
+                        title="Método Fénix — Darío Arrigazzi"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen
+                    ></iframe>
                 </div>
             </div>
 
@@ -1754,16 +1746,75 @@
                     Reserva tu llamada gratuita
                 </a>
                 <a href="#empezar" class="btn btn-ghost">
-                    Ver formas de trabajar conmigo ↓
+                    Ver oferta (-35 %) y precios ↓
                 </a>
             </div>
         </div>
     </section>
 
     <!-- =========================================================
-         SECCIÓN 2: FORMAS DE TRABAJAR CONMIGO + OFERTA DICIEMBRE -35%
+         SECCIÓN 2: TESTIMONIOS (RESULTADOS REALES ANTES DE LOS PRECIOS)
          ========================================================= -->
-    <section id="empezar" class="alt">
+    <section id="testimonios" class="alt">
+        <div class="container center reveal">
+            <h2>Resultados reales</h2>
+            <div class="rule"></div>
+        </div>
+
+        <div class="container reveal">
+            <blockquote class="quote">
+                <p>«Sentí como si me hubiera quitado un peso de encima. La desmotivación y la parálisis desaparecieron. Nunca hubiese pensado que todo procedía de la falta de valor por mi padre.»</p>
+                <cite>Natalia C.</cite>
+            </blockquote>
+        </div>
+
+        <!-- Testimonios en vídeo (con portada limpia para permitir deslizar sin trabas en móvil) -->
+        <p class="swipe-hint" aria-hidden="true">Desliza para ver más vídeos →</p>
+        <div class="snap videos reveal" aria-label="Testimonios en vídeo">
+            <div class="video v-marta">
+                <button type="button" class="vsl-facade" data-video-id="nES2IuiHWGk" data-video-title="Testimonio de Marta" aria-label="Reproducir testimonio de Marta">
+                    <img src="https://i.ytimg.com/vi/nES2IuiHWGk/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/nES2IuiHWGk/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nES2IuiHWGk/hqdefault.jpg';" alt="Testimonio en vídeo de Marta" loading="lazy" decoding="async">
+                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
+                    <span class="video-label">Testimonio de Marta</span>
+                </button>
+            </div>
+            <div class="video v-ryan">
+                <button type="button" class="vsl-facade" data-video-id="iBStROsIr2s" data-video-title="Testimonio de Ryan" aria-label="Reproducir testimonio de Ryan">
+                    <img src="https://i.ytimg.com/vi/iBStROsIr2s/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/iBStROsIr2s/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/iBStROsIr2s/hqdefault.jpg';" alt="Testimonio en vídeo de Ryan" loading="lazy" decoding="async">
+                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
+                    <span class="video-label">Testimonio de Ryan</span>
+                </button>
+            </div>
+            <div class="video v-natalia">
+                <button type="button" class="vsl-facade" data-video-id="ZD7JmoxYowE" data-video-title="Testimonio de Natalia" aria-label="Reproducir testimonio de Natalia">
+                    <img src="https://i.ytimg.com/vi/ZD7JmoxYowE/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/ZD7JmoxYowE/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ZD7JmoxYowE/hqdefault.jpg';" alt="Testimonio en vídeo de Natalia" loading="lazy" decoding="async">
+                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
+                    <span class="video-label">Testimonio de Natalia</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Capturas de reseñas (con zoom al hacer clic) -->
+        <p class="swipe-hint" aria-hidden="true">Desliza y toca para ampliar las reseñas →</p>
+        <div class="snap shots" aria-label="Reseñas de clientes">
+            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 7.webp" alt="Reseña de cliente 7" loading="lazy" decoding="async"></div>
+            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 6.webp" alt="Reseña de cliente 6" loading="lazy" decoding="async"></div>
+            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 1.webp" alt="Reseña de cliente 1" loading="lazy" decoding="async"></div>
+            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 2.webp" alt="Reseña de cliente 2" loading="lazy" decoding="async"></div>
+            <div class="shot extra"><img src="https://www.lamentedelfenix.com/assets/Captura 3.webp" alt="Reseña de cliente 3" loading="lazy" decoding="async"></div>
+            <div class="shot extra"><img src="https://www.lamentedelfenix.com/assets/Captura 4.webp" alt="Reseña de cliente 4" loading="lazy" decoding="async"></div>
+            <div class="shot extra"><img src="https://www.lamentedelfenix.com/assets/Captura 5.webp" alt="Reseña de cliente 5" loading="lazy" decoding="async"></div>
+        </div>
+
+        <div class="container more-wrap">
+            <button type="button" id="more-reviews" class="btn btn-ghost" aria-expanded="false">Ver más reseñas</button>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 3: FORMAS DE TRABAJAR CONMIGO + OFERTA DICIEMBRE -35%
+         ========================================================= -->
+    <section id="empezar">
         <div class="container">
             <div class="center reveal">
                 <h2>Cómo podemos trabajar juntos</h2>
@@ -1961,65 +2012,6 @@
     </section>
 
     <!-- =========================================================
-         SECCIÓN 3: TESTIMONIOS (RESULTADOS REALES)
-         ========================================================= -->
-    <section id="testimonios">
-        <div class="container center reveal">
-            <h2>Resultados reales</h2>
-            <div class="rule"></div>
-        </div>
-
-        <div class="container reveal">
-            <blockquote class="quote">
-                <p>«Sentí como si me hubiera quitado un peso de encima. La desmotivación y la parálisis desaparecieron. Nunca hubiese pensado que todo procedía de la falta de valor por mi padre.»</p>
-                <cite>Natalia C.</cite>
-            </blockquote>
-        </div>
-
-        <!-- Testimonios en vídeo (con portada limpia para permitir deslizar sin trabas en móvil) -->
-        <p class="swipe-hint" aria-hidden="true">Desliza para ver más vídeos →</p>
-        <div class="snap videos reveal" aria-label="Testimonios en vídeo">
-            <div class="video v-marta">
-                <button type="button" class="vsl-facade" data-video-id="nES2IuiHWGk" data-video-title="Testimonio de Marta" aria-label="Reproducir testimonio de Marta">
-                    <img src="https://i.ytimg.com/vi/nES2IuiHWGk/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/nES2IuiHWGk/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nES2IuiHWGk/hqdefault.jpg';" alt="Testimonio en vídeo de Marta" loading="lazy" decoding="async">
-                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
-                    <span class="video-label">Testimonio de Marta</span>
-                </button>
-            </div>
-            <div class="video v-ryan">
-                <button type="button" class="vsl-facade" data-video-id="iBStROsIr2s" data-video-title="Testimonio de Ryan" aria-label="Reproducir testimonio de Ryan">
-                    <img src="https://i.ytimg.com/vi/iBStROsIr2s/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/iBStROsIr2s/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/iBStROsIr2s/hqdefault.jpg';" alt="Testimonio en vídeo de Ryan" loading="lazy" decoding="async">
-                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
-                    <span class="video-label">Testimonio de Ryan</span>
-                </button>
-            </div>
-            <div class="video v-natalia">
-                <button type="button" class="vsl-facade" data-video-id="ZD7JmoxYowE" data-video-title="Testimonio de Natalia" aria-label="Reproducir testimonio de Natalia">
-                    <img src="https://i.ytimg.com/vi/ZD7JmoxYowE/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/ZD7JmoxYowE/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ZD7JmoxYowE/hqdefault.jpg';" alt="Testimonio en vídeo de Natalia" loading="lazy" decoding="async">
-                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
-                    <span class="video-label">Testimonio de Natalia</span>
-                </button>
-            </div>
-        </div>
-
-        <!-- Capturas de reseñas (con zoom al hacer clic) -->
-        <p class="swipe-hint" aria-hidden="true">Desliza y toca para ampliar las reseñas →</p>
-        <div class="snap shots" aria-label="Reseñas de clientes">
-            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 7.webp" alt="Reseña de cliente 7" loading="lazy" decoding="async"></div>
-            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 6.webp" alt="Reseña de cliente 6" loading="lazy" decoding="async"></div>
-            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 1.webp" alt="Reseña de cliente 1" loading="lazy" decoding="async"></div>
-            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 2.webp" alt="Reseña de cliente 2" loading="lazy" decoding="async"></div>
-            <div class="shot extra"><img src="https://www.lamentedelfenix.com/assets/Captura 3.webp" alt="Reseña de cliente 3" loading="lazy" decoding="async"></div>
-            <div class="shot extra"><img src="https://www.lamentedelfenix.com/assets/Captura 4.webp" alt="Reseña de cliente 4" loading="lazy" decoding="async"></div>
-            <div class="shot extra"><img src="https://www.lamentedelfenix.com/assets/Captura 5.webp" alt="Reseña de cliente 5" loading="lazy" decoding="async"></div>
-        </div>
-
-        <div class="container more-wrap">
-            <button type="button" id="more-reviews" class="btn btn-ghost" aria-expanded="false">Ver más reseñas</button>
-        </div>
-    </section>
-
-    <!-- =========================================================
          SECCIÓN 4: BIOGRAFÍA EN ACORDEÓN (CERRADA POR DEFECTO)
          ========================================================= -->
     <section id="historia" class="alt">
@@ -2146,7 +2138,7 @@
      ========================================================= -->
 <script>
 (function() {
-    /* 0. Reproductores de YouTube con portada limpia (VSL + testimonios; mejora velocidad y deslizamiento móvil) */
+    /* 0. Reproductores de YouTube con portada limpia para testimonios (mejora velocidad y deslizamiento móvil) */
     try {
         document.querySelectorAll('.vsl-facade').forEach(function(facade) {
             facade.addEventListener('click', function() {
