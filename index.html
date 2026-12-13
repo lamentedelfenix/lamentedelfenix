@@ -536,6 +536,58 @@
             }
         }
 
+        /* Nota tranquilizadora bajo el botón de reserva */
+        .vsl-note {
+            max-width: 31rem;
+            margin: 0.85rem auto 0;
+            font-size: 0.78rem;
+            line-height: 1.5;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .vsl-note strong {
+            color: var(--gold-light);
+            font-weight: 600;
+        }
+
+        /* Botón discreto para ir a biografía y experiencia */
+        .vsl-bio-wrap {
+            margin-top: 0.9rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .btn-bio-subtle {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.42rem;
+            padding: 0.44rem 0.95rem;
+            border-radius: 999px;
+            font-family: var(--sans);
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            color: rgba(245, 239, 224, 0.86);
+            background: rgba(243, 236, 217, 0.04);
+            border: 1px solid rgba(243, 236, 217, 0.16);
+            transition: border-color 0.25s ease, color 0.25s ease, background 0.25s ease, transform 0.25s ease;
+        }
+
+        .btn-bio-subtle:hover {
+            border-color: var(--line-gold);
+            color: var(--gold-light);
+            background: rgba(212, 175, 55, 0.07);
+            transform: translateY(-1px);
+        }
+
+        .btn-bio-subtle svg {
+            width: 0.85rem;
+            height: 0.85rem;
+            color: var(--gold);
+            flex-shrink: 0;
+        }
+
         /* =========================================================
 7. AVISO DE OFERTA DE DICIEMBRE (-35%) Y SELECTOR
            ========================================================= */
@@ -1749,6 +1801,18 @@
                     Ver oferta (-35 %) y precios ↓
                 </a>
             </div>
+            <p class="vsl-note">
+                <strong>Sin presión ni insistencia:</strong> no es una persecución de ventas. Es una charla de valoración para escuchar tu caso, darte pistas sobre el origen de tu conflicto y ver, sin compromiso, si puedo ayudarte.
+            </p>
+            <div class="vsl-bio-wrap">
+                <a href="#historia" id="hero-bio-link" class="btn-bio-subtle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    <span>Quién soy y mi experiencia</span>
+                </a>
+            </div>
         </div>
     </section>
 
@@ -2030,7 +2094,7 @@
                             <img src="https://www.lamentedelfenix.com/assets/dario%20perfil.webp" alt="Darío Arrigazzi" width="160" height="160" loading="lazy" decoding="async">
                         </div>
                         <div class="bio-meta">
-                            <small>Sobre mí · Opcional</small>
+                            <small>Sobre mí</small>
                             <h2>¿Quién es Darío Arrigazzi?</h2>
                             <p>Mi historia, mi etapa directiva y el origen del Método Fénix.</p>
                         </div>
@@ -2210,14 +2274,26 @@
         var accordion = document.getElementById('bio-accordion');
         var trigger = document.getElementById('bio-trigger');
         var toggleText = document.getElementById('bio-toggle-text');
+        var heroBioLink = document.getElementById('hero-bio-link');
+
+        function setBioOpen(open) {
+            if (!accordion || !trigger) return;
+            accordion.classList.toggle('is-open', open);
+            trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+            if (toggleText) {
+                toggleText.textContent = open ? 'Cerrar biografía' : 'Leer biografía';
+            }
+        }
 
         if (accordion && trigger) {
             trigger.addEventListener('click', function() {
-                var isOpen = accordion.classList.toggle('is-open');
-                trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-                if (toggleText) {
-                    toggleText.textContent = isOpen ? 'Cerrar biografía' : 'Leer biografía';
-                }
+                setBioOpen(!accordion.classList.contains('is-open'));
+            });
+        }
+
+        if (heroBioLink) {
+            heroBioLink.addEventListener('click', function() {
+                setBioOpen(true);
             });
         }
     } catch (e) {}
