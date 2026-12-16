@@ -63,9 +63,9 @@
             --surface: rgba(243, 236, 217, 0.035);
             --surface-hover: rgba(243, 236, 217, 0.065);
             --line: rgba(243, 236, 217, 0.11);
-            --line-gold: rgba(212, 175, 55, 0.34);
+            --line-gold: rgba(212, 175, 55, 0.3);
             --cream: #f5efe0;
-            --muted: rgba(245, 239, 224, 0.78);
+            --muted: rgba(245, 239, 224, 0.72);
             --gold: #d4af37;
             --gold-light: #e6c65a;
             --rose: #e91e63;
@@ -74,7 +74,7 @@
             --sans: 'Montserrat', Helvetica, Arial, sans-serif;
             --radius: 1rem;
             --shadow-lg: 0 24px 54px -14px rgba(0, 0, 0, 0.72);
-            --shadow-gold: 0 12px 32px -8px rgba(212, 175, 55, 0.34);
+            --shadow-gold: 0 12px 32px -8px rgba(212, 175, 55, 0.32);
         }
 
         /* =========================================================
@@ -98,10 +98,10 @@
             font-family: var(--sans);
             background-color: var(--bg);
             background-image:
-                radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.09) 0%, transparent 45%),
-                radial-gradient(circle at 85% 25%, rgba(233, 30, 99, 0.04) 0%, transparent 50%);
+                radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.08) 0%, transparent 45%),
+                radial-gradient(circle at 85% 25%, rgba(233, 30, 99, 0.045) 0%, transparent 50%);
             color: var(--cream);
-            line-height: 1.7;
+            line-height: 1.65;
             overflow-x: hidden;
             overflow-x: clip;
             -webkit-font-smoothing: antialiased;
@@ -133,27 +133,27 @@
         }
 
         /* =========================================================
-           3. CONTENEDORES Y SECCIONES (CON AIRE PARA LECTURA MÓVIL)
+           3. CONTENEDORES Y SECCIONES (MOBILE-FIRST)
            ========================================================= */
         .container {
-            width: min(100% - 2rem, 68rem);
+            width: min(100% - 1.75rem, 68rem);
             margin-inline: auto;
         }
 
         .narrow {
-            width: min(100% - 2rem, 46rem);
+            width: min(100% - 1.75rem, 48rem);
             margin-inline: auto;
         }
 
         section {
-            padding: 3.4rem 0;
+            padding: 3.1rem 0;
             position: relative;
         }
 
         @media (min-width: 768px) {
             .container { width: min(100% - 3rem, 68rem); }
-            .narrow { width: min(100% - 3rem, 46rem); }
-            section { padding: 5.25rem 0; }
+            .narrow { width: min(100% - 3rem, 48rem); }
+            section { padding: 5rem 0; }
         }
 
         .alt {
@@ -168,26 +168,40 @@
         h1, h2, h3 {
             font-family: var(--serif);
             font-weight: 500;
-            line-height: 1.15;
+            line-height: 1.12;
             letter-spacing: -0.01em;
             color: var(--cream);
         }
 
         h2 {
             font-size: clamp(1.9rem, 5.5vw, 2.95rem);
-            margin-bottom: 0.75rem;
-            text-wrap: balance;
+            margin-bottom: 0.65rem;
         }
 
         h3 {
-            font-size: clamp(1.38rem, 3.8vw, 1.72rem);
+            font-size: clamp(1.4rem, 3.8vw, 1.75rem);
+        }
+
+        .section-kicker {
+            display: inline-block;
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 0.45rem;
         }
 
         .lead {
             color: var(--muted);
-            font-size: clamp(0.94rem, 2.3vw, 1.06rem);
-            max-width: 38rem;
-            line-height: 1.68;
+            font-size: clamp(0.92rem, 2.3vw, 1.05rem);
+            max-width: 39rem;
+            line-height: 1.65;
+        }
+
+        .lead strong {
+            color: var(--cream);
+            font-weight: 600;
         }
 
         .center {
@@ -202,18 +216,8 @@
             width: 3.5rem;
             height: 2px;
             background: linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 65%, var(--rose) 100%);
-            margin: 1rem auto 1.35rem;
+            margin: 0.9rem auto 1.25rem;
             border-radius: 2px;
-        }
-
-        .section-kicker {
-            display: inline-block;
-            font-size: 0.7rem;
-            font-weight: 600;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--gold-light);
-            margin-bottom: 0.5rem;
         }
 
         .btn {
@@ -221,12 +225,12 @@
             align-items: center;
             justify-content: center;
             gap: 0.5rem;
-            min-height: 52px;
+            min-height: 48px;
             font-family: var(--sans);
             font-size: 0.88rem;
             font-weight: 600;
             letter-spacing: 0.03em;
-            padding: 0.95rem 1.9rem;
+            padding: 0.95rem 1.8rem;
             border-radius: 999px;
             border: 1px solid var(--gold);
             cursor: pointer;
@@ -253,15 +257,15 @@
             background: transparent;
             color: var(--gold-light);
             border-color: var(--gold-light);
-            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.22);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.2);
             transform: translateY(-2px);
         }
 
         /* =========================================================
-           5. CABECERA PERSONAL CON RETRATO VISIBLE
+           5. CABECERA PERSONAL CON RETRATO EN ARCO DE MEDIO PUNTO
            ========================================================= */
         .brand-header {
-            padding: 1.35rem 0 0.65rem;
+            padding: 1.5rem 0 0.5rem;
             text-align: center;
         }
 
@@ -269,77 +273,71 @@
             display: inline-flex;
             flex-direction: column;
             align-items: center;
-            gap: 0.8rem;
-            max-width: 28rem;
+            gap: 0.85rem;
             margin-inline: auto;
+            text-align: center;
         }
 
         .brand-portrait {
-            width: 6.2rem;
-            height: 7.4rem;
-            border-radius: 1.15rem;
+            width: 7.4rem;
+            height: 9.2rem;
+            border-radius: 999px 999px 1rem 1rem;
+            border: 1.5px solid rgba(212, 175, 55, 0.62);
+            padding: 4px;
+            background: linear-gradient(175deg, rgba(212, 175, 55, 0.26) 0%, rgba(15, 14, 12, 0.92) 100%);
+            box-shadow:
+                0 16px 36px rgba(0, 0, 0, 0.72),
+                0 0 24px -8px rgba(212, 175, 55, 0.28);
+        }
+
+        .brand-portrait-inner {
+            width: 100%;
+            height: 100%;
+            border-radius: 999px 999px 0.78rem 0.78rem;
             overflow: hidden;
-            border: 1.5px solid rgba(212, 175, 55, 0.55);
-            padding: 3px;
-            background: linear-gradient(160deg, rgba(212, 175, 55, 0.22), rgba(15, 14, 12, 0.9));
-            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65);
+            background: var(--bg-2);
         }
 
         .brand-portrait img {
             width: 100%;
             height: 100%;
             object-fit: cover;
-            object-position: top center;
-            border-radius: 0.92rem;
+            object-position: center 12%;
+            transform: scale(1.34);
+            transform-origin: 50% 12%;
         }
 
         .brand-identity strong {
             display: block;
             font-family: var(--serif);
-            font-size: clamp(1.55rem, 4.5vw, 1.95rem);
+            font-size: clamp(1.5rem, 4.4vw, 1.88rem);
             font-weight: 600;
             line-height: 1.1;
             color: var(--cream);
-            letter-spacing: 0.01em;
-        }
-
-        .brand-identity span {
-            display: block;
-            font-size: clamp(0.76rem, 2vw, 0.84rem);
-            font-weight: 500;
-            color: var(--gold-light);
-            margin-top: 0.28rem;
-            line-height: 1.4;
+            letter-spacing: 0.03em;
         }
 
         @media (min-width: 640px) {
             .brand-header {
-                padding: 1.85rem 0 0.85rem;
-            }
-            .brand-card {
-                flex-direction: row;
-                text-align: left;
-                gap: 1.15rem;
-                max-width: 36rem;
+                padding: 2rem 0 0.75rem;
             }
             .brand-portrait {
-                width: 6.8rem;
-                height: 8.1rem;
-                flex-shrink: 0;
+                width: 8.2rem;
+                height: 10.2rem;
             }
         }
 
         /* =========================================================
-           6. HERO VSL (ESPACIADO Y RESPIRABLE EN MÓVIL)
+           6. HERO VSL (ESPACIADO Y CONTRASTE EDITORIAL EN MÓVIL)
            ========================================================= */
         .vsl-hero {
-            padding: 1.25rem 0 3.25rem;
+            padding: 1rem 0 3.25rem;
             text-align: center;
         }
 
         @media (min-width: 768px) {
             .vsl-hero {
-                padding: 1.75rem 0 4.6rem;
+                padding: 1.4rem 0 4.6rem;
             }
         }
 
@@ -375,19 +373,38 @@
         }
 
         .vsl-hero h1 {
-            font-size: clamp(1.65rem, 4.8vw, 2.75rem);
+            font-size: clamp(1.92rem, 5.2vw, 2.95rem);
+            font-weight: 600;
             max-width: 44rem;
-            margin: 0 auto 1.15rem;
-            line-height: 1.16;
+            margin: 0 auto;
+            line-height: 1.12;
+            letter-spacing: -0.015em;
+            color: #fbf7ed;
             text-wrap: balance;
         }
 
+        .vsl-hero h1 em {
+            font-style: italic;
+            font-weight: 500;
+            color: var(--gold-light);
+        }
+
+        .hero-rule {
+            width: 3.75rem;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 65%, var(--rose) 100%);
+            margin: 1.15rem auto 1.2rem;
+            border-radius: 2px;
+            opacity: 0.9;
+        }
+
         .vsl-hero .vsl-sub {
-            color: var(--muted);
-            font-size: clamp(0.92rem, 2.2vw, 1.06rem);
-            max-width: 38rem;
-            margin: 0 auto 1.65rem;
-            line-height: 1.72;
+            color: rgba(245, 239, 224, 0.72);
+            font-size: clamp(0.88rem, 2.1vw, 1.02rem);
+            font-weight: 400;
+            max-width: 35rem;
+            margin: 0 auto 1.75rem;
+            line-height: 1.68;
         }
 
         .vsl-hero .vsl-sub strong {
@@ -1579,16 +1596,17 @@
 </head>
 <body data-mode="personal">
 
-<!-- CABECERA PERSONAL CON RETRATO VISIBLE -->
+<!-- CABECERA PERSONAL CON RETRATO EN ARCO DE MEDIO PUNTO -->
 <header class="brand-header">
     <div class="container">
-        <a href="#top" class="brand-card" aria-label="Darío Arrigazzi — Acompañamiento en desarrollo interior y patrones inconscientes">
+        <a href="#top" class="brand-card" aria-label="Darío Arrigazzi — Inicio">
             <div class="brand-portrait">
-                <img src="https://www.lamentedelfenix.com/assets/dario%20perfil.webp" alt="Darío Arrigazzi" width="160" height="190" fetchpriority="high" decoding="sync">
+                <div class="brand-portrait-inner">
+                    <img src="https://www.lamentedelfenix.com/assets/dario%20perfil.webp" alt="Darío Arrigazzi" width="160" height="200" fetchpriority="high" decoding="sync">
+                </div>
             </div>
             <div class="brand-identity">
                 <strong>Darío Arrigazzi</strong>
-                <span>Acompañamiento en desarrollo interior y patrones inconscientes</span>
             </div>
         </a>
     </div>
@@ -1605,7 +1623,8 @@
                 Acompañamiento individual · Método Fénix
             </span>
 
-            <h1>Deja de pelear contra reacciones automáticas que te desgastan y descubre qué hay detrás de ellas</h1>
+            <h1>Deja de pelear contra reacciones automáticas que te desgastan <em>y descubre qué hay detrás de ellas</em></h1>
+            <div class="hero-rule" aria-hidden="true"></div>
             <p class="vsl-sub">
                 Un <strong>acompañamiento individual</strong> para detectar los puntos ciegos que hoy te generan culpa, agobio o bloqueo en tus relaciones, soltar esa carga de raíz y recuperar calma y claridad.
             </p>
@@ -1693,6 +1712,7 @@
                 <p class="lead">
                     <strong>Nadie puede ver sus propios puntos ciegos desde dentro.</strong> Por eso, forzarte a actuar distinto dura pocos días. En este acompañamiento individual 1 a 1 online miramos juntos qué creencia o emoción está sosteniendo tu bloqueo para desactivarlo desde su origen:
                 </p>
+            </div>
             <div class="method-steps" id="method-steps">
                 <div class="method-progress" id="method-progress" aria-hidden="true"></div>
 
