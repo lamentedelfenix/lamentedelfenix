@@ -27,8 +27,8 @@
     <script>document.documentElement.classList.add('js');</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0f0e0c">
-    <title>Método Fénix | Darío Arrigazzi — Transformación Personal y Mentoría de Negocios</title>
-    <meta name="description" content="Descubre en 3 minutos el Método Fénix de Darío Arrigazzi: desactiva los bloqueos inconscientes que condicionan tus resultados en tu vida y en tu negocio.">
+    <title>Método Fénix | Darío Arrigazzi — Acompañamiento Individual</title>
+    <meta name="description" content="Descubre en menos de 3 minutos el Método Fénix de Darío Arrigazzi: comprende qué hay detrás de tus reacciones automáticas y recupera calma y claridad.">
     <meta name="robots" content="index, follow">
     <meta name="google-site-verification" content="Dcg6lm7959jmy4wV5tpjHY3zMxNpZ7hxZWMuBpaVAgw">
     <meta name="author" content="Darío Arrigazzi">
@@ -37,8 +37,8 @@
     <!-- Open Graph / Redes Sociales -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.lamentedelfenix.com/">
-    <meta property="og:title" content="Método Fénix | Darío Arrigazzi — Transformación Real y Mentoría">
-    <meta property="og:description" content="Mira el vídeo de 3 minutos: por qué tus creencias inconscientes y emociones reprimidas determinan tus resultados (Ser · Hacer · Tener).">
+    <meta property="og:title" content="Método Fénix | Darío Arrigazzi — Acompañamiento Individual">
+    <meta property="og:description" content="Deja de pelear contra reacciones automáticas que te desgastan y descubre qué hay detrás de ellas.">
     <meta property="og:image" content="https://www.lamentedelfenix.com/assets/banner.webp">
     <meta property="og:locale" content="es_ES">
     <meta property="og:site_name" content="La Mente del Fénix">
@@ -130,22 +130,6 @@
         :focus-visible {
             outline: 2px solid var(--gold);
             outline-offset: 3px;
-        }
-
-        /* Lógica de visibilidad para los programas (Personal vs Emprendedores) */
-        body[data-mode="emprendedores"] [data-view="personal"] {
-            display: none !important;
-        }
-        body[data-mode="personal"] [data-view="emprendedores"] {
-            display: none !important;
-        }
-
-        @keyframes fadeMode {
-            from { opacity: 0; transform: translateY(8px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .mode-animate {
-            animation: fadeMode 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) both;
         }
 
         /* =========================================================
@@ -363,19 +347,19 @@
         }
 
         .vsl-hero h1 {
-            font-size: clamp(1.38rem, 4.2vw, 2.45rem);
-            max-width: 44rem;
-            margin: 0 auto 0.55rem;
-            line-height: 1.12;
+            font-size: clamp(1.48rem, 4.3vw, 2.38rem);
+            max-width: 45rem;
+            margin: 0 auto 0.65rem;
+            line-height: 1.14;
             text-wrap: balance;
         }
 
         .vsl-hero .vsl-sub {
             color: var(--muted);
-            font-size: clamp(0.86rem, 2.2vw, 1.02rem);
-            max-width: 36rem;
-            margin: 0 auto 1.15rem;
-            line-height: 1.48;
+            font-size: clamp(0.88rem, 2.2vw, 1.03rem);
+            max-width: 39rem;
+            margin: 0 auto 1.1rem;
+            line-height: 1.54;
         }
 
         .vsl-hero .vsl-sub strong {
@@ -383,16 +367,37 @@
             font-weight: 600;
         }
 
+        .vsl-video-intro {
+            max-width: 41rem;
+            margin: 0 auto 1rem;
+            padding: 0.75rem 0.95rem;
+            border-radius: 0.75rem;
+            background: rgba(243, 236, 217, 0.03);
+            border: 1px solid rgba(212, 175, 55, 0.22);
+            font-size: clamp(0.82rem, 2.05vw, 0.93rem);
+            line-height: 1.55;
+            color: rgba(245, 239, 224, 0.88);
+        }
+
+        .vsl-video-intro strong {
+            color: var(--gold-light);
+            font-weight: 600;
+        }
+
         @media (min-width: 768px) {
             .vsl-badge {
                 font-size: 0.72rem;
-                margin-bottom: 0.75rem;
+                margin-bottom: 0.85rem;
             }
             .vsl-hero h1 {
-                margin-bottom: 0.65rem;
+                margin-bottom: 0.8rem;
             }
             .vsl-hero .vsl-sub {
-                margin-bottom: 1.5rem;
+                margin-bottom: 1.25rem;
+            }
+            .vsl-video-intro {
+                padding: 0.85rem 1.25rem;
+                margin-bottom: 1.35rem;
             }
         }
 
@@ -515,8 +520,8 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 0.85rem;
-            max-width: 26rem;
+            gap: 0.75rem;
+            max-width: 24rem;
             margin: 1.35rem auto 0;
         }
 
@@ -526,10 +531,8 @@
 
         @media (min-width: 580px) {
             .vsl-actions {
-                flex-direction: row;
                 max-width: none;
-                gap: 1rem;
-                margin-top: 2.75rem;
+                margin-top: 2rem;
             }
             .vsl-actions .btn {
                 width: auto;
@@ -538,10 +541,10 @@
 
         /* Nota tranquilizadora bajo el botón de reserva */
         .vsl-note {
-            max-width: 31rem;
+            max-width: 34rem;
             margin: 0.85rem auto 0;
-            font-size: 0.78rem;
-            line-height: 1.5;
+            font-size: 0.79rem;
+            line-height: 1.52;
             color: var(--muted);
             text-align: center;
         }
@@ -551,414 +554,183 @@
             font-weight: 600;
         }
 
-        /* Botón discreto para ir a biografía y experiencia */
-        .vsl-bio-wrap {
-            margin-top: 0.9rem;
-            display: flex;
-            justify-content: center;
-        }
-
-        .btn-bio-subtle {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.42rem;
-            padding: 0.44rem 0.95rem;
-            border-radius: 999px;
-            font-family: var(--sans);
-            font-size: 0.75rem;
+        .vsl-scroll-link {
+            display: inline-block;
+            margin-top: 0.75rem;
+            font-size: 0.8rem;
             font-weight: 500;
-            letter-spacing: 0.02em;
-            color: rgba(245, 239, 224, 0.86);
-            background: rgba(243, 236, 217, 0.04);
-            border: 1px solid rgba(243, 236, 217, 0.16);
-            transition: border-color 0.25s ease, color 0.25s ease, background 0.25s ease, transform 0.25s ease;
-        }
-
-        .btn-bio-subtle:hover {
-            border-color: var(--line-gold);
             color: var(--gold-light);
-            background: rgba(212, 175, 55, 0.07);
-            transform: translateY(-1px);
+            opacity: 0.88;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+            padding-bottom: 0.12rem;
+            transition: opacity 0.25s ease, border-color 0.25s ease;
         }
 
-        .btn-bio-subtle svg {
-            width: 0.85rem;
-            height: 0.85rem;
-            color: var(--gold);
-            flex-shrink: 0;
+        .vsl-scroll-link:hover {
+            opacity: 1;
+            border-color: var(--gold-light);
         }
 
         /* =========================================================
-7. AVISO DE OFERTA DE DICIEMBRE (-35%) Y SELECTOR
+6B. BLOQUE 2: IDENTIFICACIÓN DE PROBLEMAS Y MÉTODO FÉNIX
            ========================================================= */
-        .promo-banner {
-            max-width: 48rem;
-            margin: 1.5rem auto 1.35rem;
-            padding: 1.15rem 1.05rem;
-            border-radius: 1rem;
-            background:
-                radial-gradient(circle at 0% 0%, rgba(212, 175, 55, 0.14), transparent 55%),
-                radial-gradient(circle at 100% 100%, rgba(233, 30, 99, 0.1), transparent 55%),
-                rgba(243, 236, 217, 0.03);
-            border: 1px solid rgba(212, 175, 55, 0.45);
-            box-shadow: 0 16px 36px -14px rgba(0, 0, 0, 0.65);
-            text-align: center;
-        }
-
-        @media (min-width: 640px) {
-            .promo-banner {
-                padding: 1.3rem 1.5rem;
-            }
-        }
-
-        .promo-kicker {
-            display: inline-flex;
-            align-items: center;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 0.4rem;
-            font-size: 0.68rem;
+        .section-kicker {
+            display: inline-block;
+            font-size: 0.7rem;
             font-weight: 600;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.09em;
             text-transform: uppercase;
-            line-height: 1.35;
-            text-align: center;
-            color: #141311;
-            background: linear-gradient(135deg, var(--gold-light), var(--gold));
-            padding: 0.28rem 0.85rem;
+            color: var(--gold-light);
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.28);
+            padding: 0.26rem 0.8rem;
             border-radius: 999px;
             margin-bottom: 0.65rem;
         }
 
-        .promo-banner h3 {
-            font-size: clamp(1.32rem, 4.2vw, 1.75rem);
-            color: var(--cream);
-            margin-bottom: 0.4rem;
-            line-height: 1.18;
+        .pain-list {
+            display: grid;
+            gap: 0.75rem;
+            margin: 1.5rem 0 1.35rem;
         }
 
-        .promo-banner h3 span {
-            color: var(--gold-light);
-        }
-
-        .promo-banner p {
-            font-size: 0.88rem;
-            color: var(--muted);
-            max-width: 40rem;
-            margin: 0 auto;
-            line-height: 1.54;
-        }
-
-        .promo-banner strong {
-            color: var(--cream);
-            font-weight: 600;
-        }
-
-        .promo-meta {
+        .pain-item {
             display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 0.35rem 0.85rem;
-            margin-top: 0.85rem;
-            padding-top: 0.75rem;
-            border-top: 1px solid rgba(243, 236, 217, 0.09);
-            font-size: 0.74rem;
-            color: var(--gold-light);
-            font-weight: 500;
+            align-items: flex-start;
+            gap: 0.85rem;
+            padding: 1rem 1.05rem;
+            background: linear-gradient(165deg, rgba(243, 236, 217, 0.04) 0%, rgba(243, 236, 217, 0.015) 100%);
+            border: 1px solid var(--line);
+            border-radius: 0.9rem;
+            font-size: 0.91rem;
+            line-height: 1.55;
+            color: rgba(245, 239, 224, 0.86);
+            transition: border-color 0.25s ease, transform 0.25s ease;
         }
 
-        .mode-switcher-wrap {
-            display: flex;
-            justify-content: center;
-            margin: 1.15rem auto 1.85rem;
+        .pain-item:hover {
+            border-color: var(--line-gold);
         }
 
-        .mode-tabs {
-            display: inline-grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 0.3rem;
-            padding: 0.32rem;
-            background: rgba(15, 14, 12, 0.92);
-            border: 1px solid var(--line-gold);
-            border-radius: 999px;
-            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
-            width: min(100%, 31rem);
-        }
-
-        .mode-tab {
-            appearance: none;
-            border: 1px solid transparent;
-            background: transparent;
-            color: var(--muted);
-            font-family: var(--sans);
-            font-size: 0.75rem;
-            font-weight: 600;
-            min-height: 44px;
-            padding: 0.65rem 0.55rem;
-            border-radius: 999px;
-            cursor: pointer;
-            transition: all 0.28s ease;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.38rem;
-            text-align: center;
-            line-height: 1.2;
-        }
-
-        .mode-tab:hover {
-            color: var(--cream);
-            background: rgba(243, 236, 217, 0.05);
-        }
-
-        .mode-tab.active {
-            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 65%, #b89222 100%);
-            color: #141311;
-            box-shadow: 0 6px 18px -4px rgba(212, 175, 55, 0.45);
-        }
-
-        .mode-tab .dot {
-            width: 6px;
-            height: 6px;
+        .pain-dot {
+            width: 0.55rem;
+            height: 0.55rem;
             border-radius: 50%;
-            background: currentColor;
-            opacity: 0.65;
+            background: var(--gold-light);
+            box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.14);
+            margin-top: 0.45rem;
             flex-shrink: 0;
         }
 
-        .mode-tab.active .dot {
-            opacity: 1;
-            background: #141311;
+        .pain-item strong {
+            color: var(--cream);
+            font-weight: 600;
         }
 
-        @media (min-width: 640px) {
-            .mode-switcher-wrap {
-                margin: 1.25rem auto 2.25rem;
-            }
-            .mode-tabs {
-                gap: 0.35rem;
-                padding: 0.38rem;
-            }
-            .mode-tab {
-                font-size: 0.84rem;
-                padding: 0.7rem 1.25rem;
-                gap: 0.45rem;
-            }
+        .pain-bridge {
+            padding: 1.1rem 1.2rem;
+            border-radius: 0.9rem;
+            background: rgba(212, 175, 55, 0.06);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            text-align: center;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            color: var(--cream);
         }
 
-        /* Tarjetas de Programas */
-        .paths {
+        .method-steps {
             display: grid;
-            gap: 1.25rem;
+            gap: 1rem;
+            margin: 1.65rem 0 1.45rem;
         }
 
-        .path {
-            display: flex;
-            flex-direction: column;
-            padding: 1.65rem 1.3rem;
+        @media (min-width: 820px) {
+            .method-steps {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 1.25rem;
+            }
+        }
+
+        .method-card {
+            padding: 1.35rem 1.2rem;
             background: linear-gradient(165deg, rgba(243, 236, 217, 0.045) 0%, rgba(243, 236, 217, 0.015) 100%);
             border: 1px solid var(--line);
-            border-radius: 1.15rem;
-            box-shadow: 0 18px 40px -15px rgba(0, 0, 0, 0.55);
-            position: relative;
-            transition: transform 0.3s ease, border-color 0.3s ease;
+            border-radius: 1rem;
+            box-shadow: 0 14px 32px -14px rgba(0, 0, 0, 0.55);
+            transition: border-color 0.28s ease, transform 0.28s ease;
         }
 
-        /* En móvil mostramos primero las ofertas activas (-35%) y al final la lista de espera */
-        @media (max-width: 899px) {
-            .path-starter { order: 1; }
-            .path.featured { order: 2; }
-            .path-waitlist { order: 3; }
+        .method-card:hover {
+            border-color: var(--line-gold);
+            transform: translateY(-2px);
         }
 
-        .path.featured {
-            background:
-                radial-gradient(circle at 100% 0%, rgba(212, 175, 55, 0.13), transparent 55%),
-                linear-gradient(165deg, rgba(212, 175, 55, 0.07) 0%, rgba(243, 236, 217, 0.02) 100%);
-            border-color: rgba(212, 175, 55, 0.52);
-            box-shadow: 0 22px 48px -12px rgba(0, 0, 0, 0.7), 0 0 28px -10px rgba(212, 175, 55, 0.22);
-        }
-
-        .path-top {
-            display: flex;
+        .method-step-num {
+            display: inline-flex;
             align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 0.45rem;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            background: rgba(212, 175, 55, 0.14);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            color: var(--gold-light);
+            font-family: var(--serif);
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-bottom: 0.7rem;
+        }
+
+        .method-card h3 {
+            font-size: clamp(1.3rem, 3.4vw, 1.52rem);
             margin-bottom: 0.45rem;
         }
 
-        .path small {
-            font-size: 0.7rem;
-            font-weight: 600;
-            letter-spacing: 0.07em;
-            text-transform: uppercase;
-            color: var(--gold);
-        }
-
-        .offer-badge {
-            font-size: 0.66rem;
-            font-weight: 700;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            color: var(--rose-soft);
-            background: rgba(233, 30, 99, 0.12);
-            border: 1px solid rgba(233, 30, 99, 0.42);
-            padding: 0.18rem 0.58rem;
-            border-radius: 999px;
-        }
-
-        .path h3 {
-            font-size: 1.8rem;
-            margin-bottom: 0.35rem;
-        }
-
-        .path .price-block {
-            margin-bottom: 0.95rem;
-            padding-bottom: 0.95rem;
-            border-bottom: 1px solid var(--line);
-        }
-
-        .price-row {
-            display: flex;
-            align-items: baseline;
-            flex-wrap: wrap;
-            gap: 0.45rem 0.6rem;
-        }
-
-        .price-old {
-            font-family: var(--serif);
-            font-size: 1.2rem;
-            color: rgba(245, 239, 224, 0.45);
-            text-decoration: line-through;
-            text-decoration-color: rgba(255, 107, 155, 0.75);
-            text-decoration-thickness: 1.5px;
-        }
-
-        .price-current {
-            font-family: var(--serif);
-            font-size: 2rem;
-            font-weight: 600;
-            line-height: 1.1;
-            color: var(--gold-light);
-        }
-
-        .price-save {
-            font-size: 0.7rem;
-            font-weight: 600;
-            color: #141311;
-            background: var(--gold-light);
-            padding: 0.14rem 0.52rem;
-            border-radius: 999px;
-            align-self: center;
-        }
-
-        .path .price-sub {
-            display: block;
-            font-family: var(--sans);
-            font-size: 0.74rem;
-            font-weight: 500;
-            color: var(--muted);
-            margin-top: 0.36rem;
-            line-height: 1.45;
-        }
-
-        .path .price-sub strong {
-            color: var(--cream);
-            font-weight: 600;
-        }
-
-        .path .path-desc {
-            color: var(--muted);
-            font-size: 0.9rem;
-            margin-bottom: 1.15rem;
-        }
-
-        .includes {
-            margin: 0 0 1.5rem;
-        }
-
-        .includes li {
-            position: relative;
-            padding: 0.34rem 0 0.34rem 1.6rem;
+        .method-card p {
             font-size: 0.89rem;
-            line-height: 1.5;
-            color: rgba(245, 239, 224, 0.84);
+            line-height: 1.58;
+            color: var(--muted);
         }
 
-        .includes li strong {
+        .method-card strong {
             color: var(--cream);
             font-weight: 600;
         }
 
-        .includes li::before {
-            content: '✓';
-            position: absolute;
-            left: 0;
-            top: 0.36rem;
-            width: 1.08rem;
-            height: 1.08rem;
-            border-radius: 50%;
-            background: rgba(212, 175, 55, 0.14);
+        .tools-note {
+            max-width: 48rem;
+            margin: 0 auto 1.65rem;
+            padding: 1rem 1.15rem;
+            border-radius: 0.9rem;
+            background: rgba(243, 236, 217, 0.025);
+            border: 1px solid var(--line);
+            font-size: 0.86rem;
+            line-height: 1.58;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .tools-note strong {
             color: var(--gold-light);
-            font-size: 0.66rem;
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .path .btn {
-            margin-top: auto;
-            width: 100%;
-        }
-
-        .wait-note {
-            margin-bottom: 0.8rem;
-            font-size: 0.84rem;
-            color: var(--cream);
-            font-weight: 500;
-        }
-
-        .waitlist {
-            margin-top: auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 0.6rem;
-        }
-
-        .waitlist .btn {
-            width: 100%;
-        }
-
-        .soon-tag {
-            font-size: 0.72rem;
             font-weight: 600;
-            letter-spacing: 0.04em;
-            color: var(--rose-soft);
-            background: rgba(233, 30, 99, 0.1);
-            border: 1px solid rgba(233, 30, 99, 0.4);
-            border-radius: 2rem;
-            padding: 0.22rem 0.8rem;
         }
 
-        @media (min-width: 900px) {
-            .paths {
-                grid-template-columns: repeat(3, 1fr);
-                gap: 1.5rem;
-                align-items: stretch;
-            }
-            .path {
-                padding: 2.1rem 1.7rem;
-            }
-            .path h3 {
-                font-size: 1.9rem;
-            }
-            .path:hover {
-                transform: translateY(-4px);
-                border-color: rgba(212, 175, 55, 0.45);
-            }
+        .method-cta {
+            max-width: 38rem;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .method-cta p {
+            font-size: 0.93rem;
+            color: var(--cream);
+            margin-bottom: 1rem;
+            line-height: 1.55;
+        }
+
+        .method-cta strong {
+            color: var(--gold-light);
+            font-weight: 600;
         }
 
         /* =========================================================
@@ -1059,24 +831,35 @@
 
         .videos {
             margin-top: 0.35rem;
+            align-items: stretch;
+        }
+
+        .video-card {
+            flex: 0 0 72vw;
+            max-width: 16.5rem;
+            scroll-snap-align: center;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(165deg, rgba(243, 236, 217, 0.04) 0%, rgba(243, 236, 217, 0.015) 100%);
+            border: 1px solid var(--line);
+            border-radius: 1rem;
+            padding: 0.65rem;
+            box-shadow: 0 16px 34px rgba(0, 0, 0, 0.55);
+            transition: border-color 0.3s ease;
+        }
+
+        .video-card:hover {
+            border-color: var(--line-gold);
         }
 
         .video {
             position: relative;
-            flex: 0 0 74vw;
-            max-width: 17.5rem;
+            width: 100%;
             aspect-ratio: 9 / 16;
-            scroll-snap-align: center;
-            border-radius: 1rem;
+            border-radius: 0.75rem;
             overflow: hidden;
             background: #000;
-            border: 1px solid rgba(212, 175, 55, 0.28);
-            box-shadow: 0 16px 34px rgba(0, 0, 0, 0.6);
-            transition: border-color 0.3s ease;
-        }
-
-        .video:hover {
-            border-color: var(--gold);
+            border: 1px solid rgba(212, 175, 55, 0.25);
         }
 
         .video iframe {
@@ -1114,29 +897,183 @@
             pointer-events: none;
         }
 
-        @media (min-width: 768px) {
+        .video-story {
+            padding: 0.85rem 0.25rem 0.2rem;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .story-context {
+            font-size: 0.81rem;
+            line-height: 1.48;
+            color: var(--muted);
+        }
+
+        .story-context strong {
+            color: var(--gold-light);
+            font-weight: 600;
+        }
+
+        .story-quote-mini {
+            font-family: var(--serif);
+            font-style: italic;
+            font-size: 1.02rem;
+            line-height: 1.38;
+            color: var(--cream);
+        }
+
+        @media (min-width: 820px) {
             .videos {
-                margin-top: 1.5rem;
-                justify-content: center;
-                gap: 1.5rem;
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 1.35rem;
+                width: min(100% - 3rem, 68rem);
+                margin: 1.5rem auto 0;
+                padding: 0;
+                overflow: visible;
             }
+            .video-card {
+                max-width: none;
+            }
+        }
+
+        /* Tarjetas de testimonios escritos con contexto previo */
+        .written-reviews {
+            display: grid;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .written-reviews {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.25rem;
+                margin-top: 2.5rem;
+            }
+        }
+
+        .review-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 1.35rem 1.2rem;
+            background: linear-gradient(165deg, rgba(243, 236, 217, 0.045) 0%, rgba(243, 236, 217, 0.015) 100%);
+            border: 1px solid var(--line);
+            border-top: 1px solid var(--line-gold);
+            border-radius: 1rem;
+            box-shadow: 0 14px 30px -14px rgba(0, 0, 0, 0.55);
+        }
+
+        .review-tag {
+            display: inline-block;
+            align-self: flex-start;
+            font-size: 0.67rem;
+            font-weight: 600;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            padding: 0.2rem 0.62rem;
+            border-radius: 999px;
+            margin-bottom: 0.65rem;
+        }
+
+        .review-context {
+            font-size: 0.85rem;
+            line-height: 1.52;
+            color: var(--muted);
+            padding-bottom: 0.85rem;
+            margin-bottom: 0.85rem;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .review-context strong {
+            color: var(--cream);
+            font-weight: 600;
+        }
+
+        .review-quote {
+            font-size: 0.91rem;
+            line-height: 1.62;
+            color: var(--cream);
+            font-style: italic;
+        }
+
+        /* Botón desplegable para capturas reales de WhatsApp */
+        .shots-toggle-wrap {
+            margin-top: 1.75rem;
+            text-align: center;
+        }
+
+        .btn-shots-toggle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            min-height: 44px;
+            padding: 0.65rem 1.25rem;
+            border-radius: 999px;
+            font-family: var(--sans);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            color: var(--gold-light);
+            background: rgba(212, 175, 55, 0.06);
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            cursor: pointer;
+            transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .btn-shots-toggle:hover {
+            background: rgba(212, 175, 55, 0.14);
+            border-color: var(--gold-light);
+        }
+
+        .btn-shots-toggle svg {
+            width: 0.95rem;
+            height: 0.95rem;
+            transition: transform 0.3s ease;
+        }
+
+        .btn-shots-toggle[aria-expanded="true"] svg {
+            transform: rotate(180deg);
+        }
+
+        .shots-drawer {
+            display: none;
+            margin-top: 1.25rem;
+        }
+
+        .shots-drawer.is-open {
+            display: block;
+            animation: fadeInSoft 0.35s ease both;
+        }
+
+        @keyframes fadeInSoft {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
         }
 
         .shots {
             margin-top: 0.35rem;
+            margin-inline: -0.875rem;
+            padding-inline: 0.875rem;
             align-items: center;
         }
 
         .shot {
-            flex: 0 0 76vw;
-            max-width: 17rem;
-            height: 23rem;
-            max-height: 62vh;
+            flex: 0 0 74vw;
+            max-width: 16.5rem;
+            height: 22rem;
+            max-height: 60vh;
             scroll-snap-align: center;
             background: rgba(255, 255, 255, 0.025);
             border: 1px solid var(--line);
             border-radius: 0.9rem;
-            padding: 0.55rem;
+            padding: 0.5rem;
             box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
             transition: transform 0.3s ease, border-color 0.3s ease;
         }
@@ -1153,31 +1090,13 @@
             border-radius: 0.5rem;
         }
 
-        .shot.extra {
-            display: none;
-        }
-
-        .shots.open .shot.extra {
-            display: block;
-        }
-
-        .more-wrap {
-            margin-top: 1.5rem;
-            text-align: center;
-        }
-
-        @media (max-width: 767px) {
-            .shot.extra { display: block; }
-            .more-wrap { display: none; }
-        }
-
         @media (min-width: 768px) {
             .shots {
                 display: block;
                 columns: 4;
-                column-gap: 1.25rem;
+                column-gap: 1.2rem;
                 width: min(100% - 3rem, 68rem);
-                margin: 2.25rem auto 0;
+                margin: 1.25rem auto 0;
                 padding: 0;
                 overflow: visible;
             }
@@ -1187,7 +1106,7 @@
                 max-width: none;
                 height: auto;
                 max-height: none;
-                margin-bottom: 1.25rem;
+                margin-bottom: 1.2rem;
                 break-inside: avoid;
                 padding: 0.45rem;
                 background: rgba(243, 236, 217, 0.02);
@@ -1198,63 +1117,47 @@
                 border-radius: 0.55rem;
             }
             .shot:hover {
-                transform: translateY(-4px);
+                transform: translateY(-3px);
             }
         }
 
         /* =========================================================
-9. BIOGRAFÍA EN ACORDEÓN (ELEGANTE Y CÓMODO EN MÓVIL)
+9. PRESENTACIÓN PERSONAL VISIBLE Y DIRECTA
            ========================================================= */
-        .bio-accordion {
+        .bio-card {
             background: linear-gradient(155deg, rgba(243, 236, 217, 0.04) 0%, rgba(243, 236, 217, 0.012) 100%);
             border: 1px solid var(--line-gold);
             border-radius: 1.15rem;
-            overflow: hidden;
+            padding: 1.5rem 1.2rem;
             box-shadow: var(--shadow-lg);
-            transition: border-color 0.3s ease;
         }
 
-        .bio-trigger {
-            width: 100%;
-            appearance: none;
-            background: transparent;
-            border: 0;
-            color: inherit;
-            font-family: inherit;
-            text-align: left;
-            padding: 1.25rem 1.15rem;
-            cursor: pointer;
-            display: flex;
-            flex-direction: column;
-            align-items: stretch;
-            gap: 1rem;
-            transition: background 0.25s ease;
-        }
-
-        .bio-trigger:hover {
-            background: rgba(212, 175, 55, 0.05);
-        }
-
-        @media (min-width: 580px) {
-            .bio-trigger {
-                flex-direction: row;
-                align-items: center;
-                justify-content: space-between;
-                padding: 1.6rem 2rem;
-                gap: 1.5rem;
+        @media (min-width: 640px) {
+            .bio-card {
+                padding: 2.25rem 2.35rem;
             }
         }
 
-        .bio-trigger-left {
+        .bio-header {
             display: flex;
+            flex-direction: column;
             align-items: center;
-            gap: 0.95rem;
-            min-width: 0;
+            text-align: center;
+            gap: 1rem;
+            margin-bottom: 1.35rem;
+        }
+
+        @media (min-width: 600px) {
+            .bio-header {
+                flex-direction: row;
+                text-align: left;
+                gap: 1.35rem;
+            }
         }
 
         .bio-avatar {
-            width: 3.7rem;
-            height: 3.7rem;
+            width: 4.6rem;
+            height: 4.6rem;
             border-radius: 50%;
             overflow: hidden;
             border: 1.5px solid var(--gold);
@@ -1271,234 +1174,49 @@
             border-radius: 50%;
         }
 
-        @media (min-width: 580px) {
+        @media (min-width: 600px) {
             .bio-avatar {
-                width: 4.75rem;
-                height: 4.75rem;
+                width: 5.4rem;
+                height: 5.4rem;
             }
         }
 
-        .bio-meta small {
+        .bio-header-text small {
             display: block;
-            font-size: 0.68rem;
+            font-size: 0.7rem;
             font-weight: 600;
             letter-spacing: 0.09em;
             text-transform: uppercase;
             color: var(--gold-light);
-            margin-bottom: 0.15rem;
+            margin-bottom: 0.25rem;
         }
 
-        .bio-meta h2 {
-            font-size: clamp(1.32rem, 4.4vw, 1.95rem);
-            margin-bottom: 0.18rem;
-            line-height: 1.12;
+        .bio-header-text h2 {
+            font-size: clamp(1.55rem, 4.5vw, 2.15rem);
+            margin-bottom: 0;
+            line-height: 1.14;
         }
 
-        .bio-meta p {
-            font-size: 0.8rem;
-            color: var(--muted);
-            line-height: 1.38;
-        }
-
-        .bio-toggle-pill {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.45rem;
-            flex-shrink: 0;
-            width: 100%;
-            padding: 0.62rem 1rem;
-            border-radius: 999px;
-            border: 1px solid rgba(212, 175, 55, 0.45);
-            background: rgba(212, 175, 55, 0.08);
-            color: var(--gold-light);
-            font-size: 0.78rem;
-            font-weight: 600;
-            letter-spacing: 0.04em;
-            transition: background 0.25s ease, color 0.25s ease;
-        }
-
-        @media (min-width: 580px) {
-            .bio-toggle-pill {
-                width: auto;
-                padding: 0.52rem 1rem;
-                font-size: 0.76rem;
-            }
-        }
-
-        .bio-trigger:hover .bio-toggle-pill {
-            background: var(--gold);
-            color: #141311;
-        }
-
-        .bio-chevron {
-            width: 1rem;
-            height: 1rem;
-            transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
-        }
-
-        .bio-accordion.is-open .bio-chevron {
-            transform: rotate(180deg);
-        }
-
-        /* Animación fluida del cuerpo del acordeón */
-        .bio-panel {
+        .bio-copy {
             display: grid;
-            grid-template-rows: 0fr;
-            transition: grid-template-rows 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
-        }
-
-        .bio-accordion.is-open .bio-panel {
-            grid-template-rows: 1fr;
-        }
-
-        .bio-panel-inner {
-            overflow: hidden;
-        }
-
-        .bio-content {
-            padding: 0.4rem 1.05rem 1.75rem;
-            border-top: 1px solid var(--line);
-        }
-
-        @media (min-width: 640px) {
-            .bio-content {
-                padding: 1.25rem 2.25rem 2.5rem;
-            }
-        }
-
-        /* Timeline dentro del acordeón */
-        .story {
-            margin-top: 1.35rem;
-            position: relative;
-            padding-left: 1.3rem;
-        }
-
-        @media (min-width: 640px) {
-            .story { padding-left: 2.25rem; }
-        }
-
-        .story::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0.6rem;
-            bottom: 0.6rem;
-            width: 1.5px;
-            background: linear-gradient(180deg, var(--rose) 0%, var(--gold) 30%, var(--gold-light) 100%);
-            opacity: 0.7;
-        }
-
-        .step {
-            position: relative;
-            margin-bottom: 1.45rem;
-            padding: 1.2rem 1.05rem;
-            background: rgba(243, 236, 217, 0.025);
-            border: 1px solid var(--line);
-            border-radius: 0.9rem;
-        }
-
-        @media (min-width: 640px) {
-            .step {
-                padding: 1.75rem 2rem;
-                margin-bottom: 2rem;
-            }
-        }
-
-        .step:last-child {
-            margin-bottom: 0;
-        }
-
-        .step::before {
-            content: '';
-            position: absolute;
-            left: calc(-1.3rem - 5px);
-            top: 1.45rem;
-            width: 11px;
-            height: 11px;
-            border-radius: 50%;
-            background: var(--gold);
-            box-shadow: 0 0 0 4px #141311, 0 0 0 5px rgba(212, 175, 55, 0.35);
-        }
-
-        @media (min-width: 640px) {
-            .step::before {
-                left: calc(-2.25rem - 5px);
-                top: 1.95rem;
-            }
-        }
-
-        .step:first-child::before {
-            background: var(--rose);
-            box-shadow: 0 0 0 4px #141311, 0 0 0 5px rgba(233, 30, 99, 0.4);
-        }
-
-        .step small {
-            display: inline-block;
-            font-size: 0.68rem;
-            font-weight: 600;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--gold);
-            background: rgba(212, 175, 55, 0.1);
-            border: 1px solid rgba(212, 175, 55, 0.25);
-            padding: 0.18rem 0.62rem;
-            border-radius: 999px;
-            margin-bottom: 0.55rem;
-        }
-
-        .step:first-child small {
-            color: var(--rose-soft);
-            background: rgba(233, 30, 99, 0.1);
-            border-color: rgba(233, 30, 99, 0.3);
-        }
-
-        .step h3 {
-            margin-bottom: 0.6rem;
-            font-size: clamp(1.32rem, 3.8vw, 1.7rem);
-        }
-
-        .step p {
+            gap: 0.95rem;
+            font-size: 0.93rem;
+            line-height: 1.66;
             color: var(--muted);
-            margin-bottom: 0.8rem;
-            font-size: 0.9rem;
         }
 
-        .step p:last-child {
-            margin-bottom: 0;
-        }
-
-        .step strong {
+        .bio-copy strong {
             color: var(--cream);
             font-weight: 600;
         }
-
-        .step figure img {
-            border-radius: 0.6rem;
-            border: 1px solid rgba(243, 236, 217, 0.16);
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
-            cursor: zoom-in;
-            transition: transform 0.3s ease;
-        }
-
-        .photos {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 0.75rem;
-            align-items: center;
-            margin-top: 1.05rem;
-        }
-
-        .photos figure:nth-child(odd) { transform: rotate(-1deg); }
-        .photos figure:nth-child(even) { transform: rotate(1deg); }
 
         .company-badge {
             display: flex;
             flex-direction: column;
             align-items: flex-start;
             gap: 0.65rem;
-            margin-top: 1.15rem;
-            padding-top: 1.05rem;
+            margin-top: 1.25rem;
+            padding-top: 1.1rem;
             border-top: 1px solid var(--line);
         }
 
@@ -1516,7 +1234,6 @@
             border-radius: 0.5rem;
             border: 1px solid rgba(212, 175, 55, 0.4);
             max-width: 10rem;
-            cursor: default !important;
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
         }
 
@@ -1557,9 +1274,7 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
-            border: 0;
-            border-radius: 0;
-            box-shadow: none;
+            cursor: zoom-in;
         }
 
         .collage figure:not(:first-child) img {
@@ -1585,37 +1300,122 @@
             .collage figure:first-child img { aspect-ratio: 16 / 10; }
         }
 
-        .bio-footer-cta {
-            margin-top: 1.5rem;
-            padding-top: 1.35rem;
-            border-top: 1px solid var(--line);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            gap: 0.85rem;
+        /* =========================================================
+9B. PREGUNTAS FRECUENTES (ACORDEÓN) Y CIERRE DE RESERVA
+           ========================================================= */
+        .faq-list {
+            display: grid;
+            gap: 0.75rem;
+            margin-top: 1.65rem;
         }
 
-        .bio-footer-cta p {
-            font-family: var(--serif);
-            font-style: italic;
-            font-size: 1.25rem;
-            color: var(--cream);
+        .faq-item {
+            background: linear-gradient(165deg, rgba(243, 236, 217, 0.04) 0%, rgba(243, 236, 217, 0.015) 100%);
+            border: 1px solid var(--line);
+            border-radius: 0.9rem;
+            overflow: hidden;
+            transition: border-color 0.25s ease;
         }
 
-        .bio-footer-cta .btn {
+        .faq-item.is-open {
+            border-color: var(--line-gold);
+        }
+
+        .faq-question {
             width: 100%;
+            appearance: none;
+            background: transparent;
+            border: 0;
+            color: var(--cream);
+            font-family: var(--sans);
+            font-size: 0.92rem;
+            font-weight: 600;
+            text-align: left;
+            padding: 1.05rem 1.15rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.85rem;
+            line-height: 1.42;
         }
 
-        @media (min-width: 580px) {
-            .bio-footer-cta {
-                flex-direction: row;
-                justify-content: space-between;
-                text-align: left;
+        .faq-question:hover {
+            color: var(--gold-light);
+        }
+
+        .faq-icon {
+            width: 1.1rem;
+            height: 1.1rem;
+            color: var(--gold);
+            flex-shrink: 0;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.is-open .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 0 1.15rem 1.1rem;
+            font-size: 0.88rem;
+            line-height: 1.62;
+            color: var(--muted);
+            border-top: 1px solid rgba(243, 236, 217, 0.07);
+            padding-top: 0.85rem;
+        }
+
+        .faq-item.is-open .faq-answer {
+            display: block;
+        }
+
+        .final-cta-card {
+            padding: 2rem 1.35rem;
+            border-radius: 1.2rem;
+            background:
+                radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.14) 0%, transparent 65%),
+                linear-gradient(165deg, rgba(243, 236, 217, 0.05) 0%, rgba(243, 236, 217, 0.015) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.42);
+            box-shadow: var(--shadow-lg);
+            text-align: center;
+        }
+
+        @media (min-width: 640px) {
+            .final-cta-card {
+                padding: 2.75rem 2.5rem;
             }
-            .bio-footer-cta .btn {
-                width: auto;
-            }
+        }
+
+        .final-cta-card p {
+            max-width: 36rem;
+            margin: 0 auto 1.25rem;
+            font-size: 0.94rem;
+            line-height: 1.6;
+            color: var(--muted);
+        }
+
+        .final-guarantees {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.45rem 0.65rem;
+            margin-bottom: 1.5rem;
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: var(--gold-light);
+        }
+
+        .final-guarantees span {
+            padding: 0.24rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(212, 175, 55, 0.08);
+            border: 1px solid rgba(212, 175, 55, 0.24);
+        }
+
+        .final-cta-card .btn {
+            width: 100%;
+            max-width: 24rem;
         }
 
         /* =========================================================
@@ -1771,15 +1571,19 @@
         <div class="container">
             <span class="vsl-badge">
                 <span class="pulse-dot" aria-hidden="true"></span>
-                Empieza aquí · Mira este vídeo
+                Acompañamiento individual · Método Fénix
             </span>
 
-            <h1>Patrones con el dinero, pareja o autoestima</h1>
+            <h1>Deja de pelear contra reacciones automáticas que te desgastan y descubre qué hay detrás de ellas</h1>
             <p class="vsl-sub">
-                Descubre el origen de tus bloqueos y cómo desactivarlos de raíz en <strong>menos de 3 minutos</strong>.
+                Un <strong>acompañamiento individual</strong> para detectar los puntos ciegos que hoy te generan culpa, agobio o bloqueo en tus relaciones, soltar esa carga de raíz y recuperar calma y claridad.
             </p>
 
-            <!-- Reproductor directo de YouTube en formato cine 16:9 (1 solo toque en iOS/Instagram + conteo fiable de vistas) -->
+            <p class="vsl-video-intro">
+                <strong>Mira este vídeo de menos de 3 minutos:</strong> la ciencia demuestra que tu mente inconsciente toma decisiones hasta <strong>7 segundos antes</strong> de que tú te des cuenta. Aquí te explico cómo esa programación condiciona tus resultados en tus relaciones, tu dinero o tu autoestima —y cómo puedo ayudarte—:
+            </p>
+
+            <!-- Reproductor directo de YouTube en formato cine 16:9 -->
             <div class="vsl-frame-wrap">
                 <div class="vsl-frame" id="vsl-player">
                     <iframe
@@ -1795,362 +1599,342 @@
             <!-- Acciones directas alineadas con el final del vídeo -->
             <div class="vsl-actions">
                 <a href="https://calendar.app.google/CvpRg23khwY3wmrY8" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-                    Reserva tu llamada gratuita
-                </a>
-                <a href="#empezar" class="btn btn-ghost">
-                    Ver servicios y precios ↓
+                    Quiero hablar sobre mi situación
                 </a>
             </div>
             <p class="vsl-note">
-                <strong>Sin presión ni persecución de ventas:</strong> es una charla de valoración para escuchar tu caso, darte pistas sobre tu bloqueo y ver sin compromiso si puedo ayudarte.
+                <strong>Conversación gratuita de 20 minutos · Sin compromiso ni presión de venta.</strong> Un espacio tranquilo para escuchar tu caso y valorar si puedo ayudarte.
             </p>
-            <div class="vsl-bio-wrap">
-                <a href="#historia" id="hero-bio-link" class="btn-bio-subtle">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                        <circle cx="12" cy="7" r="4"></circle>
-                    </svg>
-                    <span>Quién soy y mi experiencia</span>
+            <a href="#empezar" class="vsl-scroll-link">Ver cómo trabajamos ↓</a>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 2: PROBLEMAS QUE TRABAJO (IDENTIFICACIÓN RÁPIDA)
+         ========================================================= -->
+    <section id="situaciones" class="alt" aria-labelledby="situaciones-title">
+        <div class="narrow reveal">
+            <div class="center">
+                <h2 id="situaciones-title">¿Te reconoces en alguna de estas situaciones?</h2>
+                <div class="rule"></div>
+                <p class="lead">A veces no hay un gran drama fuera, pero por dentro sientes un desgaste continuo:</p>
+            </div>
+
+            <ul class="pain-list">
+                <li class="pain-item">
+                    <span class="pain-dot" aria-hidden="true"></span>
+                    <span><strong>Cargas con un peso constante:</strong> sientes agobio, intranquilidad o esa sensación de tener el <em>corazón encogido</em>, como si vivir en calma te costara el doble.</span>
+                </li>
+                <li class="pain-item">
+                    <span class="pain-dot" aria-hidden="true"></span>
+                    <span><strong>Reaccionas a la defensiva en tus relaciones:</strong> con tu pareja o tu familia acabas saltando, cerrándote o entrando en dinámicas que no quieres.</span>
+                </li>
+                <li class="pain-item">
+                    <span class="pain-dot" aria-hidden="true"></span>
+                    <span><strong>Sientes culpa incluso al disfrutar:</strong> te cuesta permitirte un descanso, un placer o una decisión propia sin sentir que estás fallando.</span>
+                </li>
+                <li class="pain-item">
+                    <span class="pain-dot" aria-hidden="true"></span>
+                    <span><strong>Tu cabeza no para de dar vueltas:</strong> convives con miedo a equivocarte, autoexigencia o ansiedad que te quitan energía y sueño.</span>
+                </li>
+                <li class="pain-item">
+                    <span class="pain-dot" aria-hidden="true"></span>
+                    <span><strong>Calmas con impulsos lo que no sabes gestionar:</strong> recurres a la comida, al control o a distraerte para tapar emociones incómodas.</span>
+                </li>
+            </ul>
+
+            <p class="pain-bridge">
+                Si te ves reflejado aquí, no te falta fuerza de voluntad: estás intentando resolver desde la superficie algo que se dispara desde mucho más abajo.
+            </p>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 3: QUÉ ES EL MÉTODO FÉNIX Y CÓMO TRABAJAMOS
+         ========================================================= -->
+    <section id="empezar" aria-labelledby="metodo-title">
+        <div class="container reveal">
+            <div class="center">
+                <span class="section-kicker">Cómo trabajamos</span>
+                <h2 id="metodo-title">Qué es el Método Fénix y qué ocurre en las sesiones</h2>
+                <div class="rule"></div>
+                <p class="lead">
+                    <strong>Nadie puede ver sus propios puntos ciegos desde dentro.</strong> Por eso, forzarte a actuar distinto dura pocos días. En este acompañamiento individual 1 a 1 online miramos juntos qué creencia o emoción está sosteniendo tu bloqueo para desactivarlo desde su origen:
+                </p>
+            </div>
+
+            <div class="method-steps">
+                <article class="method-card">
+                    <span class="method-step-num" aria-hidden="true">1</span>
+                    <h3>Detectamos el punto ciego</h3>
+                    <p>Mediante escucha sin juicio y preguntas precisas, sacamos a la luz qué está disparando hoy tu malestar más allá de lo que tú alcanzas a ver solo.</p>
+                </article>
+
+                <article class="method-card">
+                    <span class="method-step-num" aria-hidden="true">2</span>
+                    <h3>Cambiamos la percepción de raíz</h3>
+                    <p>Cuando comprendes de verdad por qué reaccionas así, la carga emocional pierde fuerza. Sin «positividad tóxica» y con claridad directa, sin dorarte la píldora.</p>
+                </article>
+
+                <article class="method-card">
+                    <span class="method-step-num" aria-hidden="true">3</span>
+                    <h3>Lo aterrizamos en tu día a día</h3>
+                    <p>Trabajamos con herramientas a medida entre sesiones y <strong>seguimiento cercano por WhatsApp</strong> para que notes cambios reales: menos ruido mental, más calma y mejores vínculos.</p>
+                </article>
+            </div>
+
+            <p class="tools-note">
+                <strong>Enfoque integrador y práctico:</strong> combino <strong>PNL</strong>, <strong>Psicoanálisis</strong>, <strong>Psicología Gestalt</strong>, los <strong>niveles de conciencia de David R. Hawkins</strong> y <strong>Un Curso de Milagros</strong>, traducidos siempre a un lenguaje cotidiano, sin dogmas ni necesidad de creer en nada.
+            </p>
+
+            <div class="method-cta">
+                <p>Antes de proponerte ningún formato de trabajo, nos conocemos en una <strong>conversación gratuita de 20 minutos</strong> para escuchar tu situación y ver juntos cuál es el mejor paso para ti.</p>
+                <a href="https://calendar.app.google/CvpRg23khwY3wmrY8" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+                    Quiero hablar sobre mi situación
                 </a>
             </div>
         </div>
     </section>
 
     <!-- =========================================================
-         SECCIÓN 2: TESTIMONIOS (RESULTADOS REALES ANTES DE LOS PRECIOS)
+         SECCIÓN 4: TESTIMONIOS (RESULTADOS REALES CON CONTEXTO)
          ========================================================= -->
-    <section id="testimonios" class="alt">
+    <section id="testimonios" class="alt" aria-labelledby="testimonios-title">
         <div class="container center reveal">
-            <h2>Resultados reales</h2>
+            <h2 id="testimonios-title">Lo que ocurre cuando dejas de luchar a ciegas</h2>
             <div class="rule"></div>
+            <p class="lead">Experiencias reales de personas que decidieron mirar qué había detrás de lo que sentían.</p>
         </div>
 
-        <!-- Testimonios en vídeo (con portada limpia para permitir deslizar sin trabas en móvil) -->
-        <p class="swipe-hint" aria-hidden="true">Desliza para ver más vídeos →</p>
+        <!-- Testimonios en vídeo con contexto previo -->
+        <p class="swipe-hint" aria-hidden="true">Desliza para ver más historias en vídeo →</p>
         <div class="snap videos reveal" aria-label="Testimonios en vídeo">
-            <div class="video v-marta">
-                <button type="button" class="vsl-facade" data-video-id="nES2IuiHWGk" data-video-title="Testimonio de Marta" aria-label="Reproducir testimonio de Marta">
-                    <img src="https://i.ytimg.com/vi/nES2IuiHWGk/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/nES2IuiHWGk/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nES2IuiHWGk/hqdefault.jpg';" alt="Testimonio en vídeo de Marta" loading="lazy" decoding="async">
-                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
-                    <span class="video-label">Testimonio de Marta</span>
-                </button>
-            </div>
-            <div class="video v-ryan">
-                <button type="button" class="vsl-facade" data-video-id="iBStROsIr2s" data-video-title="Testimonio de Ryan" aria-label="Reproducir testimonio de Ryan">
-                    <img src="https://i.ytimg.com/vi/iBStROsIr2s/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/iBStROsIr2s/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/iBStROsIr2s/hqdefault.jpg';" alt="Testimonio en vídeo de Ryan" loading="lazy" decoding="async">
-                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
-                    <span class="video-label">Testimonio de Ryan</span>
-                </button>
-            </div>
-            <div class="video v-natalia">
-                <button type="button" class="vsl-facade" data-video-id="ZD7JmoxYowE" data-video-title="Testimonio de Natalia" aria-label="Reproducir testimonio de Natalia">
-                    <img src="https://i.ytimg.com/vi/ZD7JmoxYowE/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/ZD7JmoxYowE/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ZD7JmoxYowE/hqdefault.jpg';" alt="Testimonio en vídeo de Natalia" loading="lazy" decoding="async">
-                    <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
-                    <span class="video-label">Testimonio de Natalia</span>
-                </button>
-            </div>
+            <article class="video-card">
+                <div class="video v-marta">
+                    <button type="button" class="vsl-facade" data-video-id="nES2IuiHWGk" data-video-title="Testimonio de Marta" aria-label="Reproducir testimonio de Marta">
+                        <img src="https://i.ytimg.com/vi/nES2IuiHWGk/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/nES2IuiHWGk/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nES2IuiHWGk/hqdefault.jpg';" alt="Testimonio en vídeo de Marta" loading="lazy" decoding="async">
+                        <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
+                        <span class="video-label">Marta · Experiencia en vídeo</span>
+                    </button>
+                </div>
+                <div class="video-story">
+                    <p class="story-context"><strong>Llegó buscando ayuda porque</strong> cargaba con cosas muy profundas que le pesaban en el día a día y en el alma, sin calma ni claridad mental.</p>
+                    <p class="story-quote-mini">«Me encuentro mejor, duermo del tirón, siento más claridad mental y tengo más calma. Veo, percibo y siento la vida con otra perspectiva.»</p>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <div class="video v-ryan">
+                    <button type="button" class="vsl-facade" data-video-id="iBStROsIr2s" data-video-title="Testimonio de Ryan" aria-label="Reproducir testimonio de Ryan">
+                        <img src="https://i.ytimg.com/vi/iBStROsIr2s/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/iBStROsIr2s/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/iBStROsIr2s/hqdefault.jpg';" alt="Testimonio en vídeo de Ryan" loading="lazy" decoding="async">
+                        <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
+                        <span class="video-label">Ryan · Experiencia en vídeo</span>
+                    </button>
+                </div>
+                <div class="video-story">
+                    <p class="story-context"><strong>Su principal dificultad era</strong> identificar por sí mismo qué le estaba frenando exactamente y en qué aspectos necesitaba mejorar.</p>
+                    <p class="story-quote-mini">«Lo que más me gustó fue su cercanía y cómo era capaz de identificar mis problemas y marcarme el camino. Me dijo cosas que al principio me chocaron, pero después analizándolas vi que tenía razón.»</p>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <div class="video v-natalia">
+                    <button type="button" class="vsl-facade" data-video-id="ZD7JmoxYowE" data-video-title="Testimonio de Natalia" aria-label="Reproducir testimonio de Natalia">
+                        <img src="https://i.ytimg.com/vi/ZD7JmoxYowE/maxresdefault.jpg" onload="if(this.naturalWidth<=120){this.src='https://i.ytimg.com/vi/ZD7JmoxYowE/hqdefault.jpg';}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ZD7JmoxYowE/hqdefault.jpg';" alt="Testimonio en vídeo de Natalia" loading="lazy" decoding="async">
+                        <span class="vsl-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg></span>
+                        <span class="video-label">Natalia · Experiencia en vídeo</span>
+                    </button>
+                </div>
+                <div class="video-story">
+                    <p class="story-context"><strong>Quería dejar de</strong> verse arrastrada por pensamientos y emociones recurrentes que le contaminaban, sin entender qué le pasaba por dentro.</p>
+                    <p class="story-quote-mini">«Logré alcanzar un conocimiento muy interno de aquello que me estaba pasando y dejar de dar importancia a esos pensamientos y emociones que me estaban contaminando.»</p>
+                </div>
+            </article>
         </div>
 
-        <!-- Capturas de reseñas (con zoom al hacer clic) -->
-        <p class="swipe-hint" aria-hidden="true">Desliza y toca para ampliar las reseñas →</p>
-        <div class="snap shots" aria-label="Reseñas de clientes">
-            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 7.webp" alt="Reseña de cliente 7" loading="lazy" decoding="async"></div>
-            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 6.webp" alt="Reseña de cliente 6" loading="lazy" decoding="async"></div>
-            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 1.webp" alt="Reseña de cliente 1" loading="lazy" decoding="async"></div>
-            <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 2.webp" alt="Reseña de cliente 2" loading="lazy" decoding="async"></div>
-            <div class="shot extra"><img src="https://www.lamentedelfenix.com/assets/Captura 3.webp" alt="Reseña de cliente 3" loading="lazy" decoding="async"></div>
-            <div class="shot extra"><img src="https://www.lamentedelfenix.com/assets/Captura 4.webp" alt="Reseña de cliente 4" loading="lazy" decoding="async"></div>
-            <div class="shot extra"><img src="https://www.lamentedelfenix.com/assets/Captura 5.webp" alt="Reseña de cliente 5" loading="lazy" decoding="async"></div>
-        </div>
-
-        <div class="container more-wrap">
-            <button type="button" id="more-reviews" class="btn btn-ghost" aria-expanded="false">Ver más reseñas</button>
-        </div>
-    </section>
-
-    <!-- =========================================================
-         SECCIÓN 3: FORMAS DE TRABAJAR CONMIGO + DESCUENTO DE NAVIDAD
-         ========================================================= -->
-    <section id="empezar">
+        <!-- 4 experiencias escritas seleccionadas (anónimas y legibles en móvil) -->
         <div class="container">
-            <div class="center reveal">
-                <h2>Cómo podemos trabajar juntos</h2>
-                <div class="rule"></div>
-                <p class="lead">Elige tu enfoque:</p>
+            <div class="written-reviews reveal" aria-label="Experiencias escritas de clientes">
+                <article class="review-card">
+                    <div>
+                        <span class="review-tag">Agobio, miedo a fallar y culpa</span>
+                        <p class="review-context"><strong>Su principal dificultad era</strong> convivir con ideas constantes de agobio, miedo a fallar y culpabilidad cada vez que intentaba permitirse disfrutar.</p>
+                    </div>
+                    <p class="review-quote">«Me encuentro bien, más en paz y con más confianza. Es cierto que surgen ideas en la cabeza de agobio o miedo a fallar, pero las acallo pronto. En general estoy con más paz y siendo capaz de permitirme placeres sin sentir culpabilidad.»</p>
+                </article>
+
+                <article class="review-card">
+                    <div>
+                        <span class="review-tag">Pareja y culpa familiar</span>
+                        <p class="review-context"><strong>Llegó buscando ayuda porque</strong> estaba a la defensiva con el chico al que estaba conociendo y cargaba con culpa en la relación con su madre.</p>
+                    </div>
+                    <p class="review-quote">«Me sentí aliviada y con mucha paz. Esos días me fui de viaje con el chico que estoy conociendo —con el que estaba últimamente a la defensiva— y sentí que todo ese mal rollo había desaparecido y todo fluía perfecto, pudiendo ser el uno con el otro sin juicios. Y respecto a la relación con mi madre, en los actos con los que me sentía culpable, he tenido más determinación para no sentirme mal.»</p>
+                </article>
+
+                <article class="review-card">
+                    <div>
+                        <span class="review-tag">Impulsos emocionales con la comida</span>
+                        <p class="review-context"><strong>Quería dejar de</strong> recurrir a la comida por impulso cuando sentía malestar emocional, saliendo a comprar para atiborrarse.</p>
+                    </div>
+                    <p class="review-quote">«Soy capaz de no salir a comprar algo y atiborrarme. Tiro algo más de lo que hay en casa, pero más sano y en menor cantidad, y a veces ni eso. Claramente había una relación entre la comida y la emoción.»</p>
+                </article>
+
+                <article class="review-card">
+                    <div>
+                        <span class="review-tag">Falta de claridad para avanzar</span>
+                        <p class="review-context"><strong>Llegó buscando ayuda porque</strong>, aunque ya intuía por dónde venían algunos de sus bloqueos, le faltaba claridad sobre desde dónde empezar a trabajarlos.</p>
+                    </div>
+                    <p class="review-quote">«Aunque ya intuía algunos aspectos, me diste más claridad. Las preguntas fueron potentes y aún sigo pensando en ellas. Lo de desde dónde tengo que trabajar resonó mucho en mí. Sé que habrá que trabajar bastante, pero desde ya sé que estoy en buenas manos.»</p>
+                </article>
             </div>
 
-            <!-- AVISO DE DESCUENTO DE NAVIDAD (Edita las fechas aquí fácilmente) -->
-            <div class="promo-banner reveal" role="note" aria-label="Descuento de Navidad">
-                <span class="promo-kicker">Descuento de Navidad · Del 5 al 15 de diciembre</span>
-                <h3><span>35 % de descuento</span> en pago único</h3>
-                <p>
-                    Disponible en procesos individuales reservando tu llamada entre el <strong>5 y el 15 de diciembre</strong> (también disponible en cuotas habituales).
-                </p>
+            <!-- Desplegable cerrado con las capturas reales de WhatsApp -->
+            <div class="shots-toggle-wrap reveal">
+                <button type="button" id="toggle-shots" class="btn-shots-toggle" aria-expanded="false" aria-controls="shots-drawer">
+                    <span id="toggle-shots-text">Ver capturas reales de mensajes (WhatsApp)</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
             </div>
 
-            <!-- Selector simple para elegir entre Personal o Emprendedores -->
-            <div class="mode-switcher-wrap">
-                <div class="mode-tabs" role="tablist" aria-label="Elige tu enfoque de acompañamiento">
-                    <button type="button" class="mode-tab active" data-set-mode="personal" role="tab" aria-selected="true">
-                        <span class="dot" aria-hidden="true"></span>
-                        <span>Transformación Personal</span>
-                    </button>
-                    <button type="button" class="mode-tab" data-set-mode="emprendedores" role="tab" aria-selected="false">
-                        <span class="dot" aria-hidden="true"></span>
-                        <span>Para Emprendedores</span>
-                    </button>
+            <div id="shots-drawer" class="shots-drawer">
+                <p class="swipe-hint" aria-hidden="true">Desliza y toca cualquier captura para ampliarla →</p>
+                <div class="snap shots" aria-label="Capturas reales de mensajes de clientes">
+                    <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 7.webp" alt="Mensaje real de cliente 1" loading="lazy" decoding="async"></div>
+                    <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 6.webp" alt="Mensaje real de cliente 2" loading="lazy" decoding="async"></div>
+                    <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 1.webp" alt="Mensaje real de cliente 3" loading="lazy" decoding="async"></div>
+                    <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 2.webp" alt="Mensaje real de cliente 4" loading="lazy" decoding="async"></div>
+                    <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 3.webp" alt="Mensaje real de cliente 5" loading="lazy" decoding="async"></div>
+                    <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 4.webp" alt="Mensaje real de cliente 6" loading="lazy" decoding="async"></div>
+                    <div class="shot"><img src="https://www.lamentedelfenix.com/assets/Captura 5.webp" alt="Mensaje real de cliente 7" loading="lazy" decoding="async"></div>
                 </div>
-            </div>
-
-            <!-- OPCIÓN A: TRANSFORMACIÓN PERSONAL -->
-            <div class="paths mode-animate" data-view="personal">
-                <article class="path path-waitlist">
-                    <div class="path-top">
-                        <small>Comunidad · Próximamente</small>
-                        <span class="offer-badge">Precio fundador</span>
-                    </div>
-                    <h3>Membresía Fénix</h3>
-                    <div class="price-block">
-                        <div class="price-row">
-                            <span class="price-old">55 €</span>
-                            <span class="price-current">35 € / mes</span>
-                            <span class="price-save">Lista prioritaria</span>
-                        </div>
-                        <span class="price-sub"><strong>Precio especial al abrir</strong> solo en lista prioritaria</span>
-                    </div>
-                    <p class="path-desc">Entrenamiento continuo en grupo para desbloquear tu vida a tu ritmo.</p>
-                    <ul class="includes">
-                        <li>3 directos al mes conmigo (grabados)</li>
-                        <li>Aula con meditaciones guiadas y ejercicios</li>
-                        <li>Comunidad de apoyo desde el móvil</li>
-                    </ul>
-                    <div class="waitlist">
-                        <a href="https://forms.gle/aCEpJjFa19YQSB62A" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Apúntate a la lista prioritaria</a>
-                        <span class="soon-tag">Apertura muy pronto</span>
-                    </div>
-                </article>
-
-                <article class="path path-starter">
-                    <div class="path-top">
-                        <small>Para dar el primer paso</small>
-                        <span class="offer-badge">-35 % · Pago único</span>
-                    </div>
-                    <h3>Pack de Inicio · 2 sesiones</h3>
-                    <div class="price-block">
-                        <div class="price-row">
-                            <span class="price-old">150 €</span>
-                            <span class="price-current">97 €</span>
-                            <span class="price-save">Ahorras 53 €</span>
-                        </div>
-                        <span class="price-sub"><strong>Descuento de Navidad (5–15 dic)</strong> · Sesión inicial (1 h 30) + refuerzo</span>
-                    </div>
-                    <p class="path-desc">Localizamos la raíz de tu bloqueo y te llevas herramientas desde el día 1.</p>
-                    <ul class="includes">
-                        <li><strong>Sesión individual profunda</strong> (1 h 30 min)</li>
-                        <li><strong>Sesión de refuerzo</strong> a las 2 semanas</li>
-                        <li>Resumen escrito de bloqueos detectados</li>
-                        <li>Meditación de reprogramación a medida</li>
-                    </ul>
-                    <a href="https://calendar.app.google/CvpRg23khwY3wmrY8" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Reservar llamada de valoración</a>
-                </article>
-
-                <article class="path featured">
-                    <div class="path-top">
-                        <small>Transformación profunda · 3 meses</small>
-                        <span class="offer-badge">-35 % · Pago único</span>
-                    </div>
-                    <h3>Acompañamiento 1 a 1</h3>
-                    <div class="price-block">
-                        <div class="price-row">
-                            <span class="price-old">960 €</span>
-                            <span class="price-current">624 €</span>
-                            <span class="price-save">Ahorras 336 €</span>
-                        </div>
-                        <span class="price-sub"><strong>Descuento de Navidad (5–15 dic)</strong> · O 3 cuotas de 320 € / mes</span>
-                    </div>
-                    <p class="path-desc">Proceso mano a mano para desactivar la culpa, sanar emociones y vivir en paz.</p>
-                    <ul class="includes">
-                        <li><strong>12 sesiones 1 a 1</strong> (1 por semana)</li>
-                        <li>Meditaciones guiadas hechas a medida</li>
-                        <li>Plan de acción con hábitos y ejercicios</li>
-                        <li>Grabación y resumen clave de cada sesión</li>
-                        <li><strong>Soporte por WhatsApp</strong> de lunes a viernes</li>
-                    </ul>
-                    <a href="https://calendar.app.google/CvpRg23khwY3wmrY8" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Reserva tu llamada gratuita</a>
-                </article>
-            </div>
-
-            <!-- OPCIÓN B: MENTORÍA PARA EMPRENDEDORES -->
-            <div class="paths mode-animate" data-view="emprendedores">
-                <article class="path path-waitlist">
-                    <div class="path-top">
-                        <small>Comunidad · Próximamente</small>
-                        <span class="offer-badge">Precio fundador</span>
-                    </div>
-                    <h3>Membresía Fénix</h3>
-                    <div class="price-block">
-                        <div class="price-row">
-                            <span class="price-old">55 €</span>
-                            <span class="price-current">35 € / mes</span>
-                            <span class="price-save">Lista prioritaria</span>
-                        </div>
-                        <span class="price-sub"><strong>Precio especial al abrir</strong> solo en lista prioritaria</span>
-                    </div>
-                    <p class="path-desc">Entrenamiento continuo en comunidad para sostener tu claridad mental.</p>
-                    <ul class="includes">
-                        <li>3 directos al mes conmigo (grabados)</li>
-                        <li>Aula con meditaciones, PNL y ejercicios</li>
-                        <li>Comunidad de apoyo desde el móvil</li>
-                    </ul>
-                    <div class="waitlist">
-                        <a href="https://forms.gle/aCEpJjFa19YQSB62A" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Apúntate a la lista prioritaria</a>
-                        <span class="soon-tag">Apertura muy pronto</span>
-                    </div>
-                </article>
-
-                <article class="path path-starter">
-                    <div class="path-top">
-                        <small>Auditoría Mente + Negocio</small>
-                        <span class="offer-badge">-35 % · Pago único</span>
-                    </div>
-                    <h3>Pack de Inicio · 2 sesiones</h3>
-                    <div class="price-block">
-                        <div class="price-row">
-                            <span class="price-old">250 €</span>
-                            <span class="price-current">162 €</span>
-                            <span class="price-save">Ahorras 88 €</span>
-                        </div>
-                        <span class="price-sub"><strong>Descuento de Navidad (5–15 dic)</strong> · Sesión intensiva (1 h 30) + refuerzo</span>
-                    </div>
-                    <p class="path-desc">Detectamos el bloqueo inconsciente y el cuello de botella de tu proyecto.</p>
-                    <ul class="includes">
-                        <li><strong>Sesión 1 a 1 intensiva</strong> (1 h 30 min)</li>
-                        <li><strong>Sesión de refuerzo</strong> a las 2 semanas</li>
-                        <li><strong>Consejo empresarial:</strong> ideas, ventas y operativa</li>
-                        <li>Mapa escrito de bloqueos + hoja de ruta</li>
-                        <li>Meditación de reprogramación a medida</li>
-                    </ul>
-                    <a href="https://calendar.app.google/CvpRg23khwY3wmrY8" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Reservar llamada de valoración</a>
-                </article>
-
-                <article class="path featured">
-                    <div class="path-top">
-                        <small>Mente + Estrategia · 3 meses</small>
-                        <span class="offer-badge">-35 % · Pago único</span>
-                    </div>
-                    <h3>Mentoría 1 a 1 Emprendedores</h3>
-                    <div class="price-block">
-                        <div class="price-row">
-                            <span class="price-old">1.350 €</span>
-                            <span class="price-current">877 €</span>
-                            <span class="price-save">Ahorras 473 €</span>
-                        </div>
-                        <span class="price-sub"><strong>Descuento de Navidad (5–15 dic)</strong> · O 3 cuotas de 450 € / mes</span>
-                    </div>
-                    <p class="path-desc">Mentalidad (PNL y UCDM) unida a mi experiencia como Director de Operaciones.</p>
-                    <ul class="includes">
-                        <li><strong>12 sesiones 1 a 1</strong> (1 por semana)</li>
-                        <li><strong>Asesoría de negocio:</strong> estrategia, precios y ventas</li>
-                        <li><strong>Reprogramación</strong> contra el autosabotaje</li>
-                        <li>Plan de acción, grabaciones y resúmenes</li>
-                        <li>Meditaciones a medida según tu avance</li>
-                        <li><strong>Soporte por WhatsApp</strong> de lunes a viernes</li>
-                    </ul>
-                    <a href="https://calendar.app.google/CvpRg23khwY3wmrY8" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Reserva tu llamada gratuita</a>
-                </article>
             </div>
         </div>
     </section>
 
     <!-- =========================================================
-         SECCIÓN 4: BIOGRAFÍA EN ACORDEÓN (CERRADA POR DEFECTO)
+         SECCIÓN 5: PRESENTACIÓN PERSONAL VISIBLE
          ========================================================= -->
-    <section id="historia" class="alt">
+    <section id="historia" aria-labelledby="historia-title">
         <div class="narrow reveal">
-            <div class="bio-accordion" id="bio-accordion">
-                <!-- Cabecera clicable del acordeón -->
-                <button
-                    type="button"
-                    class="bio-trigger"
-                    id="bio-trigger"
-                    aria-expanded="false"
-                    aria-controls="bio-panel"
-                >
-                    <div class="bio-trigger-left">
-                        <div class="bio-avatar">
-                            <img src="https://www.lamentedelfenix.com/assets/dario%20perfil.webp" alt="Darío Arrigazzi" width="160" height="160" loading="lazy" decoding="async">
-                        </div>
-                        <div class="bio-meta">
-                            <small>Sobre mí</small>
-                            <h2>¿Quién es Darío Arrigazzi?</h2>
-                            <p>Mi historia, mi etapa directiva y el origen del Método Fénix.</p>
-                        </div>
+            <div class="bio-card">
+                <div class="bio-header">
+                    <div class="bio-avatar">
+                        <img src="https://www.lamentedelfenix.com/assets/dario%20perfil.webp" alt="Darío Arrigazzi" width="160" height="160" loading="lazy" decoding="async">
                     </div>
-
-                    <span class="bio-toggle-pill">
-                        <span class="bio-toggle-text" id="bio-toggle-text">Leer biografía</span>
-                        <svg class="bio-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <polyline points="6 9 12 15 18 9"></polyline>
-                        </svg>
-                    </span>
-                </button>
-
-                <!-- Contenido desplegable (Oculto por defecto) -->
-                <div class="bio-panel" id="bio-panel" role="region" aria-labelledby="bio-trigger">
-                    <div class="bio-panel-inner">
-                        <div class="bio-content">
-                            <div class="story">
-                                <!-- Paso 1 -->
-                                <div class="step">
-                                    <small>1 · Mis raíces y mi primera escuela</small>
-                                    <h3>Lo que aprendí en casa sobre salud y negocios</h3>
-                                    <p>Nací en una familia de emprendedores —tanto mis padres como mis dos hermanos lo son— y crecí viendo trabajar a mi padre: un terapeuta brillante y profundamente admirado en su profesión. Tenía una mente privilegiada para entender el cuerpo y quienes pasaban por su consulta decían que <strong>obraba auténticos milagros en la salud de las personas</strong>.</p>
-                                    <p>Su prestigio como profesional de la salud e hidroterapeuta de colon lo llevó incluso a ser invitado al programa <em>Saber Vivir</em> de TVE. <strong>Observar de cerca esa capacidad para ir a la raíz de un problema y generar resultados reales fue una gran escuela</strong> y despertó en mí el interés por comprender cómo funciona la mente humana.</p>
-                                    <div class="photos">
-                                        <figure><img src="https://www.lamentedelfenix.com/assets/mama%20y%20familia.webp" alt="Mi familia y yo, de pequeños" loading="lazy" decoding="async"></figure>
-                                        <figure><img src="https://www.lamentedelfenix.com/assets/Yo%20peque%C3%B1o.webp" alt="Yo, de pequeño" loading="lazy" decoding="async"></figure>
-                                    </div>
-                                </div>
-
-                                <!-- Paso 2 -->
-                                <div class="step">
-                                    <small>2 · Éxito por fuera, bloqueo por dentro</small>
-                                    <h3>Exempresario y Director de Operaciones</h3>
-                                    <p>Con esa base emprendedora familiar, construí mi camino en el mundo de los negocios y llegué a ser <strong>empresario y Director de Operaciones en el Grupo Lovenature Superfoods</strong>, liderando equipos y tomando decisiones bajo presión cada día.</p>
-                                    <p>Sin embargo, aunque hacia fuera todo parecía funcionar, <strong>por dentro no tenía paz</strong>: cargaba con autoexigencia, miedo a exponerme tal como era, dificultad para poner límites y una profunda sensación de insuficiencia.</p>
-                                    <figure class="company-badge">
-                                        <img src="https://www.lamentedelfenix.com/assets/Logo%20Lovenature.webp" alt="Logo de Lovenature Superfoods" width="220" height="110" loading="lazy" decoding="async">
-                                        <figcaption>
-                                            <strong>Etapa Directiva · Grupo Lovenature Superfoods</strong>
-                                            Empresario y Director de Operaciones
-                                        </figcaption>
-                                    </figure>
-                                </div>
-
-                                <!-- Paso 3 -->
-                                <div class="step">
-                                    <small>3 · El giro a los 30 años · El Método Fénix</small>
-                                    <h3>Sanar de raíz y unir mente con estrategia</h3>
-                                    <p>A los 30 años tomé la decisión más importante de mi vida: dejé mi puesto directivo para sanar mis propios bloqueos y <strong>llevar todo lo aprendido al terreno de la mente inconsciente</strong>.</p>
-                                    <p>Así nació el <strong>Método Fénix</strong>, donde hoy integro <strong>Coaching, PNL, David R. Hawkins y Un Curso de Milagros</strong> —junto con visión estratégica real si tienes un negocio— para ayudarte a transformar lo que eres por dentro y, como consecuencia, los resultados que ves en tu vida.</p>
-                                    <div class="collage">
-                                        <figure><img src="https://www.lamentedelfenix.com/assets/yo-sofa.webp" alt="Darío hablando a cámara en su canal de YouTube" loading="lazy" decoding="async"><figcaption>Mi canal de YouTube</figcaption></figure>
-                                        <figure><img src="https://www.lamentedelfenix.com/assets/retiro-charla.webp" alt="Charla en uno de mis retiros La mente del Fénix" loading="lazy" decoding="async"><figcaption>Retiro, a los 31 años</figcaption></figure>
-                                        <figure><img src="https://www.lamentedelfenix.com/assets/sesion-1-a-1.webp" alt="Sesión 1 a 1 por videollamada" loading="lazy" decoding="async"><figcaption>Sesiones 1 a 1</figcaption></figure>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Cierre dentro del acordeón -->
-                            <div class="bio-footer-cta">
-                                <p>¿Hablamos sobre tu caso?</p>
-                                <a href="https://calendar.app.google/CvpRg23khwY3wmrY8" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-                                    Reserva tu llamada gratuita
-                                </a>
-                            </div>
-                        </div>
+                    <div class="bio-header-text">
+                        <small>Sobre mí</small>
+                        <h2 id="historia-title">Soy Darío Arrigazzi, creador de La Mente del Fénix</h2>
                     </div>
                 </div>
+
+                <div class="bio-copy">
+                    <p>Antes de dedicarme al acompañamiento personal, pasé años en el mundo de la empresa como empresario y <strong>Director de Operaciones</strong> en comercio internacional, coordinando logística y equipos entre España y África bajo presión cada día.</p>
+                    <p>De cara hacia fuera todo parecía funcionar, <strong>pero por dentro no tenía paz:</strong> cargaba con autoexigencia, miedo a mostrarme tal como era y dificultad para poner límites. A los 30 años dejé mi puesto directivo para mirar de frente mis propios bloqueos y comprender cómo funciona nuestra mente inconsciente.</p>
+                    <p>Hoy acompaño de forma individual a personas que sienten que repiten patrones que les desgastan, uniendo profundidad interior con una mirada práctica y con los pies en la tierra: sin rodeos, sin juicios y con seguimiento cercano.</p>
+                </div>
+
+                <figure class="company-badge">
+                    <img src="https://www.lamentedelfenix.com/assets/Logo%20Lovenature.webp" alt="Logo de Lovenature Superfoods" width="220" height="110" loading="lazy" decoding="async">
+                    <figcaption>
+                        <strong>Etapa Directiva · Grupo Lovenature Superfoods</strong>
+                        Exempresario y Director de Operaciones
+                    </figcaption>
+                </figure>
+
+                <div class="collage" aria-label="Fotos de Darío trabajando">
+                    <figure><img src="https://www.lamentedelfenix.com/assets/yo-sofa.webp" alt="Darío hablando a cámara en su canal de YouTube" loading="lazy" decoding="async"><figcaption>Canal de YouTube</figcaption></figure>
+                    <figure><img src="https://www.lamentedelfenix.com/assets/retiro-charla.webp" alt="Charla en retiro La Mente del Fénix" loading="lazy" decoding="async"><figcaption>Encuentros y charlas</figcaption></figure>
+                    <figure><img src="https://www.lamentedelfenix.com/assets/sesion-1-a-1.webp" alt="Sesión individual online 1 a 1" loading="lazy" decoding="async"><figcaption>Sesiones 1 a 1</figcaption></figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 6: PREGUNTAS FRECUENTES (ACORDEÓN)
+         ========================================================= -->
+    <section id="faq" class="alt" aria-labelledby="faq-title">
+        <div class="narrow reveal">
+            <div class="center">
+                <h2 id="faq-title">Preguntas frecuentes</h2>
+                <div class="rule"></div>
+                <p class="lead">Respuestas claras antes de reservar tu conversación gratuita.</p>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>¿Esto es terapia psicológica o atención sanitaria?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        No. No soy psicólogo titulado ni ofrezco psicoterapia clínica ni atención sanitaria. Mi trabajo es un acompañamiento individual de desarrollo personal y autoconocimiento para ayudarte a identificar y comprender los patrones inconscientes que condicionan tu día a día. Si necesitas atención médica o psicológica sanitaria, este proceso no la sustituye.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>Ya he leído libros o visto mucho contenido sobre esto, ¿en qué cambia?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        Entender algo con la cabeza no basta para desactivar una reacción automática, porque cuando estás dentro del problema tienes puntos ciegos que no ves solo. En las sesiones trabajamos sobre tu caso concreto mediante preguntas precisas para sacar a la luz lo que hoy pasa desapercibido.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>¿Qué ocurre exactamente en la conversación gratuita de 20 minutos?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        Es una charla breve y sin compromiso, por teléfono o videollamada (como te resulte más cómodo). Me cuentas qué estás atravesando, te doy una primera mirada honesta sobre lo que percibo en tu caso y resolvemos tus dudas. Al final valoramos juntos si mi acompañamiento encaja contigo, sin presión de venta.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>Mencionas Un Curso de Milagros o David R. Hawkins, ¿tengo que creer en algo?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        En absoluto. Uso esas herramientas junto con PNL, Psicoanálisis y Gestalt como mapas prácticos para entender la mente y las emociones. No necesitas ninguna creencia espiritual previa; trabajamos siempre desde tu vida cotidiana.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>¿Cómo se organiza el acompañamiento si decidimos trabajar juntos?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        En nuestra llamada de 20 minutos te explicaré con total transparencia las opciones disponibles según tu caso: desde un pack inicial de 2 sesiones para empezar a poner claridad hasta un proceso individual continuado. Tú decides libremente si quieres dar el paso.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 7: RESERVA FINAL DE CONVERSACIÓN GRATUITA
+         ========================================================= -->
+    <section id="reservar" aria-labelledby="reservar-title">
+        <div class="narrow reveal">
+            <div class="final-cta-card">
+                <span class="section-kicker">Primer paso</span>
+                <h2 id="reservar-title">Hablemos 20 minutos sobre tu situación</h2>
+                <div class="rule"></div>
+                <p>Si llevas tiempo cargando con el mismo peso o repitiendo reacciones que te desgastan, no tienes que seguir resolviéndolo a ciegas. Reserva tu conversación gratuita y veamos juntos qué está ocurriendo.</p>
+                <div class="final-guarantees">
+                    <span>20 min (teléfono o videollamada)</span>
+                    <span>100 % gratuita</span>
+                    <span>Sin compromiso</span>
+                </div>
+                <a href="https://calendar.app.google/CvpRg23khwY3wmrY8" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+                    Quiero hablar sobre mi situación
+                </a>
             </div>
         </div>
     </section>
@@ -2185,11 +1969,11 @@
 </div>
 
 <!-- =========================================================
-     SCRIPTS: MODO OFERTA, ACORDEÓN BIO, LIGHTBOX Y ANIMACIONES
+     SCRIPTS: VÍDEOS, DESPLEGABLES, LIGHTBOX Y ANIMACIONES
      ========================================================= -->
 <script>
 (function() {
-    /* 0. Reproductores de YouTube con portada limpia para testimonios (mejora velocidad y deslizamiento móvil) */
+    /* 0. Reproductores de YouTube con portada limpia para testimonios */
     try {
         document.querySelectorAll('.vsl-facade').forEach(function(facade) {
             facade.addEventListener('click', function() {
@@ -2208,84 +1992,38 @@
         });
     } catch (e) {}
 
-    /* 1. Selector de programas (Personal vs Emprendedores) con soporte para URL ?modo= */
+    /* 1. Desplegable cerrado para capturas reales de WhatsApp */
     try {
-        var body = document.body;
-        var tabs = document.querySelectorAll('.mode-tab');
-        var titles = {
-            emprendedores: 'Método Fénix para Emprendedores | Darío Arrigazzi',
-            personal: 'Método Fénix | Darío Arrigazzi — Transformación Personal y Mentoría'
-        };
+        var shotsBtn = document.getElementById('toggle-shots');
+        var shotsBtnText = document.getElementById('toggle-shots-text');
+        var shotsDrawer = document.getElementById('shots-drawer');
 
-        function setMode(mode, updateUrl) {
-            if (mode !== 'emprendedores' && mode !== 'personal') mode = 'personal';
-            body.setAttribute('data-mode', mode);
-            if (titles[mode]) document.title = titles[mode];
-
-            tabs.forEach(function(tab) {
-                var isAct = tab.getAttribute('data-set-mode') === mode;
-                tab.classList.toggle('active', isAct);
-                tab.setAttribute('aria-selected', isAct ? 'true' : 'false');
+        if (shotsBtn && shotsDrawer) {
+            shotsBtn.addEventListener('click', function() {
+                var isOpen = shotsDrawer.classList.toggle('is-open');
+                shotsBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                if (shotsBtnText) {
+                    shotsBtnText.textContent = isOpen
+                        ? 'Ocultar capturas de WhatsApp'
+                        : 'Ver capturas reales de mensajes (WhatsApp)';
+                }
             });
-
-            if (updateUrl) {
-                try {
-                    var url = new URL(window.location);
-                    url.searchParams.set('modo', mode);
-                    window.history.replaceState({}, '', url);
-                } catch (e) {}
-            }
         }
+    } catch (e) {}
 
-        tabs.forEach(function(btn) {
+    /* 2. Acordeón de Preguntas Frecuentes */
+    try {
+        document.querySelectorAll('.faq-question').forEach(function(btn) {
             btn.addEventListener('click', function() {
-                setMode(btn.getAttribute('data-set-mode'), true);
+                var item = btn.closest('.faq-item');
+                if (!item) return;
+                var isOpen = item.classList.toggle('is-open');
+                btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
             });
         });
-
-        var params = new URLSearchParams(window.location.search);
-        var urlMode = params.get('modo');
-        var path = (window.location.pathname || '').toLowerCase();
-
-        if (urlMode === 'personal' || urlMode === 'emprendedores') {
-            setMode(urlMode, false);
-        } else if (path.indexOf('emprendedores') !== -1) {
-            setMode('emprendedores', false);
-        } else {
-            setMode('personal', false);
-        }
     } catch (e) {}
 
-    /* 2. Acordeón de Biografía (Cerrado por defecto) */
-    try {
-        var accordion = document.getElementById('bio-accordion');
-        var trigger = document.getElementById('bio-trigger');
-        var toggleText = document.getElementById('bio-toggle-text');
-        var heroBioLink = document.getElementById('hero-bio-link');
-
-        function setBioOpen(open) {
-            if (!accordion || !trigger) return;
-            accordion.classList.toggle('is-open', open);
-            trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
-            if (toggleText) {
-                toggleText.textContent = open ? 'Cerrar biografía' : 'Leer biografía';
-            }
-        }
-
-        if (accordion && trigger) {
-            trigger.addEventListener('click', function() {
-                setBioOpen(!accordion.classList.contains('is-open'));
-            });
-        }
-
-        if (heroBioLink) {
-            heroBioLink.addEventListener('click', function() {
-                setBioOpen(true);
-            });
-        }
-    } catch (e) {}
-
-    /* 3. Modal Lightbox para reseñas y fotografías */
+    /* 3. Modal Lightbox para capturas y fotografías */
     try {
         var modal = document.getElementById('image-modal');
         var modalImg = document.getElementById('modal-image');
@@ -2305,7 +2043,7 @@
             document.body.style.overflow = '';
         }
 
-        document.querySelectorAll('.shot img, .step figure:not(.company-badge) img').forEach(function(img) {
+        document.querySelectorAll('.shot img, .collage img').forEach(function(img) {
             img.addEventListener('click', function() {
                 openModal(img.src, img.alt);
             });
@@ -2320,16 +2058,6 @@
         document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape') closeModal();
         });
-
-        var moreBtn = document.getElementById('more-reviews');
-        var shots = document.querySelector('.shots');
-        if (moreBtn && shots) {
-            moreBtn.addEventListener('click', function() {
-                var isOpen = shots.classList.toggle('open');
-                moreBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-                moreBtn.textContent = isOpen ? 'Ver menos reseñas' : 'Ver más reseñas';
-            });
-        }
     } catch (e) {}
 
     /* 4. Animaciones suaves al hacer scroll */
